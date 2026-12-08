@@ -34,7 +34,7 @@ jobs:
       - name: Record dependency advisories
         run: |
           mkdir -p artifacts
-          npm audit --json > artifacts/dependency-audit.json || true
+          npm audit --audit-level=high --json > artifacts/dependency-audit.json
           npm audit --omit=dev --audit-level=high --json > artifacts/production-audit.json
       - name: Install Chromium browser smoke-test tooling
         run: |
