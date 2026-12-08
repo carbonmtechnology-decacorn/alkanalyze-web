@@ -125,4 +125,4 @@ export const today = [
  *  - video:   process.mp4 (all six stages in one clip, scrubbed with scroll)
  * While false, the page runs on the code-drawn carbon-chain animation alone.
  */
-export const filmAssets = { stills: true, hero: true, video: false } as const;
+export const filmAssets = { stills: true, hero: true, video: true } as const;

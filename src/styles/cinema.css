@@ -427,7 +427,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 5rem var(--cm-gutter) 7rem;
+  padding: 8.4rem var(--cm-gutter) 7rem;
   max-width: 52rem;
 }
 .cm-film-count {
@@ -475,7 +475,7 @@ body {
   }
 }
 .cm-film-title {
-  font-size: clamp(2.6rem, 6.4vw, 6.2rem);
+  font-size: clamp(2.6rem, min(6.4vw, 10.5vh), 6.2rem);
   margin: 0.9rem 0 1.2rem;
 }
 .cm-film-text > .cm-chip + .cm-film-title {

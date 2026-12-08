@@ -1,12 +1,23 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import ChainField from "./ChainField";
 import { filmAssets, stages } from "@/data/story";
 
 const N = stages.length;
 const clamp = (v: number, lo: number, hi: number) => Math.min(Math.max(v, lo), hi);
+
+// The film is ~12 MB, so only wide screens that allow motion and are not on data saver load it.
+const VIDEO_QUERY = "(min-width: 900px) and (prefers-reduced-motion: no-preference)";
+const subscribeVideo = (cb: () => void) => {
+  const mq = window.matchMedia(VIDEO_QUERY);
+  mq.addEventListener("change", cb);
+  return () => mq.removeEventListener("change", cb);
+};
+const wantsVideo = () =>
+  window.matchMedia(VIDEO_QUERY).matches &&
+  !(navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
 
 /**
  * A pinned film that plays as you scroll. Each stage has its own still in
@@ -22,6 +33,7 @@ export default function ProcessFilm() {
   const [active, setActive] = useState(0);
   const [videoReady, setVideoReady] = useState(false);
   const [missing, setMissing] = useState<Record<number, boolean>>({});
+  const showVideo = useSyncExternalStore(subscribeVideo, wantsVideo, () => false) && filmAssets.video;
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -104,7 +116,7 @@ export default function ProcessFilm() {
               />
             ),
           )}
-          {filmAssets.video && (
+          {showVideo && (
             <video
               ref={videoRef}
               className="cm-film-video"
