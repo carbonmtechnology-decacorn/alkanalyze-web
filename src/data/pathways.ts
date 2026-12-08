@@ -26,7 +26,7 @@ export const pathways: Pathway[] = [
       "FuelMax is our LDO-grade precursor oil. Magnet removes the contaminants that stop pyrolysis oil from working in industrial equipment, so what remains behaves like the fuel it replaces.",
     body: [
       "FuelMax is made from mixed plastic waste that would otherwise reach landfills or incinerators. YieldBoost converts it to oil, and Magnet decontaminates that oil.",
-      "The result is a drop-in substitute for LDO in boilers and furnaces, and a feed for refinery co-processing.",
+      "The result is a drop-in substitute for LDO in boilers and furnaces, with 20 to 30% less fuel-related downtime, and a feed for refinery co-processing.",
     ],
     facts: [
       { label: "Flash point", value: "62°C" },

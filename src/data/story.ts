@@ -121,7 +121,8 @@ export const today = [
 /**
  * Generated film assets. Flip these to true when the files exist in public/film:
  *  - stills:  stage-1.jpg ... stage-6.jpg
- *  - video:   process.mp4 (scrubbed with scroll)
+ *  - hero:    hero.mp4 (looping clip behind the hero headline)
+ *  - video:   process.mp4 (all six stages in one clip, scrubbed with scroll)
  * While false, the page runs on the code-drawn carbon-chain animation alone.
  */
-export const filmAssets = { stills: false, video: false } as const;
+export const filmAssets = { stills: true, hero: true, video: false } as const;

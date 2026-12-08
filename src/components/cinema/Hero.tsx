@@ -21,7 +21,19 @@ export default function Hero() {
             onError={() => setStillMissing(true)}
           />
         )}
-        <ChainField stage={0.35} className="cm-hero-chains" />
+        {filmAssets.hero && (
+          <video
+            className="cm-hero-video"
+            src="/film/hero.mp4"
+            poster="/film/stage-1.jpg"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+          />
+        )}
+        <ChainField stage={0.35} className="cm-hero-chains" intensity={filmAssets.hero ? 0.6 : 1} />
         <div className="cm-hero-shade" />
       </div>
 

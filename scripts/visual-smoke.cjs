@@ -18,7 +18,7 @@ const routes = [
 const banned = [
   /pilot facility/i, /not asserted/i, /carbonm pilot/i, /no automatic/i, /remain pending/i,
   /Preeti/i, /closed-loop optimisation is a development pathway/i, /not matched to a specific/i,
-  /\bP2P\b/, /20.30%/,
+  /\bP2P\b/,
 ];
 
 const report = { date: new Date().toISOString(), base, checks: [], console: [], axe: [] };

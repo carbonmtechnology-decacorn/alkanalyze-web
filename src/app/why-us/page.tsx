@@ -22,6 +22,12 @@ const reasons = [
     label: "less chloride",
   },
   {
+    title: "Fewer stoppages on the burner and furnace.",
+    body: "Lower contaminant load means less fouling and fewer fuel-related stops. FuelMax users see 20 to 30% less fuel-related downtime, which keeps boilers and furnaces producing.",
+    stat: "20 to 30%",
+    label: "less fuel-related downtime",
+  },
+  {
     title: "A clean start for higher-value products.",
     body: "Purified FuelMax and NovaNaph are the precursors for circular solvents, lubricant base oils and jet-range fuel. The cleaner the starting point, the further the chemistry can go.",
     stat: "C8 to C16",

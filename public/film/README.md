@@ -5,6 +5,7 @@ The homepage runs on a code-drawn carbon-chain animation. Drop generated media h
 | File | Used for |
 | --- | --- |
 | `stage-1.jpg` to `stage-6.jpg` | Full-bleed still behind each stage (waste, YieldBoost, Magnet, precursors, specialty chemicals, SAF). 1920x1080, under 250 KB each. `stage-1.jpg` also sits behind the hero. |
+| `hero.mp4` | Looping clip behind the hero headline (muted, hidden under reduced motion). `stage-1.jpg` is its poster. |
 | `process.mp4` | One continuous clip of all six stages, scrubbed by scroll. |
 
 Encode the video for smooth scrubbing (every frame a keyframe, no audio):
