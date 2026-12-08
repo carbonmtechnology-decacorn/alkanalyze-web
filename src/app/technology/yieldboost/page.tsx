@@ -3,6 +3,7 @@ import TechPage from "@/components/TechPage";
 export default function YieldBoostPage() {
   return (
     <TechPage
+      image="/film/stage-2.jpg"
       chip="Process intelligence"
       title="YieldBoost: pyrolysis that adapts to the waste in front of it."
       lede="Mixed plastic is never the same twice. YieldBoost tunes the reactor to each feedstock, lifting oil yield to 70% where standard-condition chemical recycling returns 40 to 60%."

@@ -1,3 +1,4 @@
+import HeroMedia from "@/components/HeroMedia";
 import type { Metadata } from "next";
 import Link from "next/link";
 import ChainField from "@/components/cinema/ChainField";
@@ -19,7 +20,8 @@ const solvents = [
 export default function SpecialtyChemicalsPage() {
   return (
     <div className="cm-page">
-      <section className="cm-page-hero" data-tone="mint" style={{ minHeight: "78svh", display: "flex", alignItems: "flex-end" }}>
+      <section className="cm-page-hero" data-tone="mint" data-media style={{ minHeight: "78svh", display: "flex", alignItems: "flex-end" }}>
+        <HeroMedia image="/img/specialty.jpg" />
         <ChainField stage={4} intensity={0.8} className="cm-hero-chains" />
         <div className="cm-wrap" style={{ position: "relative" }}>
           <span className="cm-chip">In development</span>

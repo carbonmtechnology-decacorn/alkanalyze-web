@@ -7,6 +7,7 @@ const rows = magnetEfficiencyRows.filter((r) => r.parameter !== "Colour");
 export default function MagnetPage() {
   return (
     <TechPage
+      image="/film/stage-3.jpg"
       tone="mint"
       chip="Patent filed"
       title="Magnet: from pyrolysis oil to clean precursor material."

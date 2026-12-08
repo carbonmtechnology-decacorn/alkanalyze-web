@@ -1,3 +1,4 @@
+import HeroMedia from "@/components/HeroMedia";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -50,7 +51,8 @@ const reasons = [
 export default function WhyUsPage() {
   return (
     <div className="cm-page">
-      <section className="cm-page-hero">
+      <section className="cm-page-hero" data-media>
+        <HeroMedia image="/img/feedstock.jpg" />
         <div className="cm-wrap">
           <h1 className="cm-page-title">Why industry works with CarbonM.</h1>
           <p className="cm-lede">

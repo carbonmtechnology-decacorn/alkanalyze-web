@@ -1,3 +1,4 @@
+import HeroMedia from "@/components/HeroMedia";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -43,7 +44,8 @@ const feeds = [
 export default function ApplicationsPage() {
   return (
     <div className="cm-page">
-      <section className="cm-page-hero">
+      <section className="cm-page-hero" data-media>
+        <HeroMedia image="/img/marine.jpg" />
         <div className="cm-wrap">
           <h1 className="cm-page-title">Waste plastic in. Industry-ready oil out.</h1>
           <p className="cm-lede">

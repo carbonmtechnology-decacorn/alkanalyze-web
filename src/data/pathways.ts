@@ -12,6 +12,7 @@ export type Pathway = {
   uses: string[];
   cta: string;
   topic: string;
+  image: string;
 };
 
 export const pathways: Pathway[] = [
@@ -38,6 +39,7 @@ export const pathways: Pathway[] = [
     uses: ["Boilers and furnaces", "Drop-in LDO substitution", "Refinery co-processing"],
     cta: "Discuss FuelMax",
     topic: "FuelMax",
+    image: "/film/stage-4.jpg",
   },
   {
     slug: "p2naphtha",
@@ -62,6 +64,7 @@ export const pathways: Pathway[] = [
     uses: ["Refinery co-processing", "Petrochemical feedstock", "Circular plastics"],
     cta: "Discuss NovaNaph",
     topic: "NovaNaph",
+    image: "/film/stage-5.jpg",
   },
   {
     slug: "p2marine",
@@ -86,6 +89,7 @@ export const pathways: Pathway[] = [
     uses: ["MGO applications", "VLSFO applications", "Bunker supply chains"],
     cta: "Discuss marine fuel",
     topic: "Marine fuel",
+    image: "/img/marine.jpg",
   },
   {
     slug: "p2jet",
@@ -109,5 +113,6 @@ export const pathways: Pathway[] = [
     uses: ["Aviation fuel blending", "Recycled-carbon fuel route"],
     cta: "Discuss SAF",
     topic: "SAF",
+    image: "/film/stage-6.jpg",
   },
 ];

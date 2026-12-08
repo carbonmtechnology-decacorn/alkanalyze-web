@@ -1055,6 +1055,50 @@ body {
     radial-gradient(70% 90% at 90% 0%, rgba(150, 215, 255, 0.22), transparent 70%),
     var(--cm-ink);
 }
+.cm-page-hero > .cm-wrap {
+  position: relative;
+  z-index: 1;
+}
+.cm-hero-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+.cm-hero-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(4, 17, 12, 0.94) 0%, rgba(4, 17, 12, 0.7) 42%, rgba(4, 17, 12, 0.2) 100%),
+    linear-gradient(0deg, rgba(4, 17, 12, 0.9) 0%, rgba(4, 17, 12, 0) 38%);
+}
+.cm-hero-media-img,
+.cm-hero-media-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cm-hero-media-video {
+  animation: cm-fade-in 1.2s var(--cm-ease) both;
+}
+@keyframes cm-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.cm-page-hero[data-media] .cm-hero-chains {
+  z-index: 0;
+  mix-blend-mode: screen;
+  opacity: 0.55;
+}
+@media (max-width: 899px) {
+  .cm-hero-media::after {
+    background: linear-gradient(0deg, rgba(4, 17, 12, 0.95) 0%, rgba(4, 17, 12, 0.72) 55%, rgba(4, 17, 12, 0.5) 100%);
+  }
+}
 .cm-page-title {
   max-width: 58rem;
   margin: 0 0 1.5rem;

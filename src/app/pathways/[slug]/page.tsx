@@ -1,3 +1,4 @@
+import HeroMedia from "@/components/HeroMedia";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -44,7 +45,8 @@ export default async function PathwayPage({ params }: Props) {
     <div className="cm-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-      <section className="cm-page-hero" data-tone={tone}>
+      <section className="cm-page-hero" data-tone={tone} data-media>
+        <HeroMedia image={p.image} />
         <div className="cm-wrap">
           <span className="cm-chip">{p.status}</span>
           <h1 className="cm-page-title">{p.headline}</h1>

@@ -1,3 +1,4 @@
+import HeroMedia from "@/components/HeroMedia";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -34,7 +35,8 @@ const areas = [
 export default function ImpactPage() {
   return (
     <div className="cm-page">
-      <section className="cm-page-hero" data-tone="mint">
+      <section className="cm-page-hero" data-tone="mint" data-media>
+        <HeroMedia image="/img/feedstock.jpg" />
         <div className="cm-wrap">
           <h1 className="cm-page-title">Carbon worth keeping in circulation.</h1>
           <p className="cm-lede">

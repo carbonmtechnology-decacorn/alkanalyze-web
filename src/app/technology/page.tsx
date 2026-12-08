@@ -1,3 +1,4 @@
+import HeroMedia from "@/components/HeroMedia";
 import Link from "next/link";
 import { stages } from "@/data/story";
 import { proofPoints } from "@/data/story";
@@ -5,7 +6,8 @@ import { proofPoints } from "@/data/story";
 export default function TechnologyPage() {
   return (
     <div className="cm-page">
-      <section className="cm-page-hero">
+      <section className="cm-page-hero" data-media>
+        <HeroMedia image="/img/technology.jpg" />
         <div className="cm-wrap">
           <h1 className="cm-page-title">YieldBoost converts. Magnet purifies.</h1>
           <p className="cm-lede">

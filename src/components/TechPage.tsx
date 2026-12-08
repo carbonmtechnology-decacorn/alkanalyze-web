@@ -1,8 +1,10 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import HeroMedia from "@/components/HeroMedia";
 
 type Props = {
   tone?: "mint" | "sky";
+  image?: string;
   chip?: string;
   title: string;
   lede: string;
@@ -16,6 +18,7 @@ type Props = {
 
 export default function TechPage({
   tone,
+  image,
   chip,
   title,
   lede,
@@ -28,7 +31,8 @@ export default function TechPage({
 }: Props) {
   return (
     <div className="cm-page">
-      <section className="cm-page-hero" data-tone={tone}>
+      <section className="cm-page-hero" data-tone={tone} data-media={image ? "" : undefined}>
+        {image && <HeroMedia image={image} />}
         <div className="cm-wrap">
           {chip && <span className="cm-chip">{chip}</span>}
           <h1 className="cm-page-title">{title}</h1>

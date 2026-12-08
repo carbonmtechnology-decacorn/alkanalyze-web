@@ -1,3 +1,4 @@
+import HeroMedia from "@/components/HeroMedia";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -15,7 +16,8 @@ export default function AboutPage() {
 
   return (
     <div className="cm-page">
-      <section className="cm-page-hero">
+      <section className="cm-page-hero" data-media>
+        <HeroMedia image="/img/lab.jpg" />
         <div className="cm-wrap">
           <h1 className="cm-page-title">Founded in 2025 to give plastic waste a second life as chemistry.</h1>
           <p className="cm-lede">
