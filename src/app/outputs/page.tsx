@@ -130,6 +130,7 @@ export default function OutputsPage() {
         </div>
       </section>
 
+      <div className="field-wrap py-12"><a href="/specialty-chemicals" className="field-link">Specialty chemicals & SAF development roadmap ↗</a></div>
       <CTASection
         headline="Want to validate FuelMax or NovaNaph for your use case?"
         description="CarbonM can structure a testing pathway for waste suppliers, fuel buyers, refinery coprocessing partners, petrochemical partners and investors."

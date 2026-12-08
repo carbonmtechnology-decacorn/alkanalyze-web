@@ -48,6 +48,20 @@ jobs:
             sleep 2
           done
           node scripts/visual-smoke.cjs
+      - name: Localhost development browser smoke test
+        run: |
+          npm run dev -- --hostname localhost --port 3001 > /tmp/carbonm-dev.log 2>&1 &
+          for i in $(seq 1 40); do
+            if curl -fsS http://localhost:3001/ > /dev/null; then break; fi
+            sleep 2
+          done
+          node scripts/dev-smoke.cjs
+      - name: Preserve server logs
+        if: always()
+        run: |
+          mkdir -p artifacts
+          cp /tmp/carbonm-next.log artifacts/production-server.log 2>/dev/null || true
+          cp /tmp/carbonm-dev.log artifacts/dev-server.log 2>/dev/null || true
       - name: Upload homepage and carousel screenshots
         if: always()
         uses: actions/upload-artifact@v4

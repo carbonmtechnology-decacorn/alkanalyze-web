@@ -50,6 +50,18 @@ export default function Navbar() {
                   <Link href="/technology">Overview</Link>
                   <Link href="/technology/yieldboost">YieldBoost</Link>
                   <Link href="/technology/magnet">Magnet</Link>
+                  <Link href="/specialty-chemicals">Specialty chemicals</Link>
+                </div>
+              </div>
+            ) : l.name === "Company" ? (
+              <div className="tech-menu" key={l.name}>
+                <Link href="/about">
+                  Company <ChevronDown size={12} aria-hidden="true" />
+                </Link>
+                <div className="tech-submenu">
+                  <Link href="/about">People & purpose</Link>
+                  <Link href="/pilot">Pilot facility</Link>
+                  <Link href="/news">Wins & news</Link>
                 </div>
               </div>
             ) : (
@@ -96,6 +108,12 @@ export default function Navbar() {
               Magnet
             </Link>
           </div>
+          <Link href="/specialty-chemicals" onClick={() => setOpen(false)}>
+            Specialty chemicals ↗
+          </Link>
+          <Link href="/news" onClick={() => setOpen(false)}>
+            Wins & news ↗
+          </Link>
           <Link href="/contact" onClick={() => setOpen(false)}>
             Contact CarbonM ↗
           </Link>

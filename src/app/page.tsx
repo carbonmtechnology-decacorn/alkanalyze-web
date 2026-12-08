@@ -6,11 +6,13 @@ import ScrollStory from "@/components/ScrollStory";
 import PathwayExplorer from "@/components/PathwayExplorer";
 import YieldConsole from "@/components/YieldConsole";
 import MagnetEvidence from "@/components/MagnetEvidence";
+import Recognition from "@/components/Recognition";
+import ProductRoadmap from "@/components/ProductRoadmap";
 import { team } from "@/data/team";
 export const metadata: Metadata = {
   title: { absolute: "CarbonM | Engineering the Next Life of Carbon" },
   description:
-    "CarbonM develops FuelMax industrial fuel and NovaNaph circular feedstocks from difficult plastics. Explore YieldBoost, Magnet and four qualification pathways.",
+    "CarbonM develops FuelMax industrial fuel and NovaNaph circular feedstocks, with specialty solvents, lubricant base oils and SAF programmes in development.",
   alternates: { canonical: "/" },
 };
 const entities = {
@@ -82,9 +84,9 @@ export default function Home() {
               <em>circulation.</em>
             </h1>
             <p className="hero-intro">
-              Difficult plastics. Valuable hydrocarbons.
+              Industrial fuel. Circular naphtha.
               <br />
-              Built around chemistry. Refined for industry.
+              Specialty chemicals and SAF in development.
             </p>
             <a className="field-button" href="#pathways">
               Choose your pathway <ArrowDown aria-hidden="true" />
@@ -167,6 +169,7 @@ export default function Home() {
       <YieldConsole />
       <MagnetEvidence />
       <PathwayExplorer />
+      <ProductRoadmap />
       <section className="value-section field-wrap" id="industrial-value">
         <div className="section-topline">
           <span>05 / Why CarbonM</span>
@@ -323,6 +326,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Recognition />
       <section className="contact-finale">
         <div className="field-wrap">
           <div className="section-topline">

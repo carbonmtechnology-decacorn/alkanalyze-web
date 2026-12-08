@@ -1,64 +1,37 @@
-# CarbonM Website Final V3.2 Dependency Fixed
+# CarbonM website
 
-This ZIP fixes the Tailwind opacity-class error and updates the package versions/security settings.
+Next.js / React / TypeScript website. Use Node.js 22 LTS and the committed lockfile.
 
-## Run locally
+## Run your local checkout
 
-Use Node.js 20.9+.
+In GitHub Desktop, select `website/nov2026-cinematic` and **Fetch origin → Pull origin**. This is the draft redesign branch; it has not been merged into `main`.
+
+Stop the old development server with **Ctrl+C**, then run from the repository folder:
 
 ```bash
-npm install
-npm run dev
+npm ci
+npm run dev:clean
 ```
 
-Then check production build:
+Open **http://localhost:3000**. `dev:clean` clears only the generated `.next` cache and starts Next.js. It keeps source, images and the dependency lockfile. Do not run Live Server or open an HTML file for this app.
+
+For a different port: `npm run dev:clean -- --port 3001`. For a LAN device, set `CARBONM_DEV_ORIGIN` to the hostname/IP used by that device.
+
+## Validate
 
 ```bash
 npm run typecheck
+npm run lint
 npm run build
-npm audit
+npm run start
 ```
 
-If you previously installed an older copy, delete `node_modules`, `.next`, and `package-lock.json` before reinstalling:
+GitHub Actions also runs Chromium desktop/mobile interaction checks, axe accessibility checks, a no-JavaScript navigation/evidence pass, and a separate `next dev` smoke test on localhost. Screenshots, traces and JSON reports are attached to the workflow run.
 
-```bash
-rmdir /s /q node_modules
-rmdir /s /q .next
-del package-lock.json
-npm install
-npm run dev
-```
+## Content and assets
 
-## Image filenames
-
-Team images are expected to use lowercase hyphenated `.jpg` names, for example:
-
-```txt
-public/team/mihir-tomar-profile.jpg
-public/team/gaurav-gupta-profile.jpg
-```
-
-Do not use `.jpeg` unless you also update the path in `src/data/team.ts`.
-
-## Security dependency changes
-
-- Next.js: `^16.3.2`
-- React / React DOM: `^19.2.8`
-- ESLint: `^9.39.1`
-- ESLint config: flat config via `eslint.config.mjs`
-- PostCSS: `^8.5.26`
-- `overrides` added for PostCSS and Sharp transitive dependency resolution.
-
-## Dev origin warning
-
-`next.config.mjs` includes:
-
-```js
-allowedDevOrigins: ["10.204.43.93"]
-```
-
-If your local network IP changes, update this value or remove it if you only use `localhost`.
-
-## Why this version exists
-
-V3.1 upgraded `eslint-config-next` to Next 16 but left ESLint on v8, which caused `ERESOLVE unable to resolve dependency tree`. V3.2 upgrades ESLint to v9 and switches the config to `eslint.config.mjs`, matching the peer dependency required by `eslint-config-next@16.3.2`.
+- `src/data/pathways.ts`: P2P, P2J, P2M and P2N technical content. Canonical slugs remain `p2p`, `p2jet`, `p2marine`, `p2naphtha`.
+- `src/data/recognition.ts`: source-linked wins and news. Add published features only after checking the original source.
+- Specialty solvents, lubricant base oils and SAF are development programmes, not certified products.
+- `public/carbonm-pilot.webp` and `public/magnet-comparison.webp` are original CarbonM photographs. Sample appearance is not a contaminant measurement.
+- See `docs/qa` for review evidence. Keep review in the draft PR; do not merge into `main` without approval.

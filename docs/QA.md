@@ -1,3 +1,5 @@
+> The November evidence below is retained as history. The December interaction changes supersede its tab/selector behaviour. See [December regression review](QA-2026-12-08.md) for the current implementation and latest verified run.
+
 # Browser and engineering review
 
 Status: PASS for engineering/browser regression; draft pending human visual approval. Main remains unchanged.
