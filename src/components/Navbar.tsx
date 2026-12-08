@@ -1,121 +1,81 @@
 "use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
-import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
+import { useEffect, useState } from "react";
+
 const links = [
   { name: "Technology", href: "/technology" },
-  { name: "Pathways", href: "/#pathways" },
   { name: "Applications", href: "/applications" },
-  { name: "Evidence", href: "/outputs" },
-  { name: "Why CarbonM", href: "/why-us" },
+  { name: "Specialty chemicals and SAF", href: "/specialty-chemicals" },
   { name: "Company", href: "/about" },
+  { name: "News", href: "/news" },
 ];
+
 export default function Navbar() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [solid, setSolid] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setSolid(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
     <header
-      className="site-header"
+      className="cm-nav"
+      data-solid={solid || open}
       onKeyDown={(e) => {
         if (e.key === "Escape") setOpen(false);
       }}
     >
-      <div className="site-nav">
-        <Link className="site-brand" href="/" onClick={() => setOpen(false)}>
-          <Image
-            src="/carbonm-logo.png"
-            alt=""
-            width={42}
-            height={42}
-            priority
-          />
+      <div className="cm-nav-bar">
+        <Link className="cm-brand" href="/">
+          <Image src="/carbonm-logo.png" alt="" width={40} height={40} priority />
           <span>
             CarbonM<small>FuelMax Technology</small>
           </span>
         </Link>
-        <nav aria-label="Main navigation" className="desktop-nav">
-          {links.map((l) =>
-            l.name === "Technology" ? (
-              <div className="tech-menu" key={l.name}>
-                <Link
-                  href={l.href}
-                  aria-current={pathname === l.href ? "page" : undefined}
-                >
-                  {l.name}
-                  <ChevronDown size={12} aria-hidden="true" />
-                </Link>
-                <div className="tech-submenu">
-                  <Link href="/technology">Overview</Link>
-                  <Link href="/technology/yieldboost">YieldBoost</Link>
-                  <Link href="/technology/magnet">Magnet</Link>
-                  <Link href="/specialty-chemicals">Specialty chemicals</Link>
-                </div>
-              </div>
-            ) : l.name === "Company" ? (
-              <div className="tech-menu" key={l.name}>
-                <Link href="/about">
-                  Company <ChevronDown size={12} aria-hidden="true" />
-                </Link>
-                <div className="tech-submenu">
-                  <Link href="/about">People & purpose</Link>
-                  <Link href="/pilot">Pilot facility</Link>
-                  <Link href="/news">Wins & news</Link>
-                </div>
-              </div>
-            ) : (
-              <Link
-                key={l.name}
-                href={l.href}
-                aria-current={pathname === l.href ? "page" : undefined}
-              >
-                {l.name}
-              </Link>
-            ),
-          )}
-        </nav>
-        <Link href="/contact" className="nav-contact">
-          Let’s talk <ArrowUpRight size={15} aria-hidden="true" />
-        </Link>
-        <button
-          className="mobile-toggle"
-          aria-label={open ? "Close navigation" : "Open navigation"}
-          aria-expanded={open}
-          aria-controls="mobile-navigation"
-          onClick={() => setOpen((v) => !v)}
-        >
-          {open ? <X /> : <Menu />}
-        </button>
-      </div>
-      {open && (
-        <nav
-          className="mobile-navigation"
-          id="mobile-navigation"
-          aria-label="Mobile navigation"
-        >
+
+        <nav className="cm-links" aria-label="Main navigation">
           {links.map((l) => (
-            <Link key={l.name} href={l.href} onClick={() => setOpen(false)}>
+            <Link
+              key={l.href}
+              href={l.href}
+              aria-current={pathname === l.href || pathname.startsWith(l.href + "/") ? "page" : undefined}
+            >
               {l.name}
-              <ArrowUpRight size={16} aria-hidden="true" />
             </Link>
           ))}
-          <div className="mobile-tech">
-            <Link href="/technology/yieldboost" onClick={() => setOpen(false)}>
-              YieldBoost
+        </nav>
+
+        <Link href="/contact" className="cm-btn cm-nav-cta">
+          Talk to us
+        </Link>
+        <button
+          type="button"
+          className="cm-menu"
+          aria-expanded={open}
+          aria-controls="cm-mobile"
+          onClick={() => setOpen((v) => !v)}
+        >
+          {open ? "Close" : "Menu"}
+        </button>
+      </div>
+
+      {open && (
+        <nav className="cm-mobile" id="cm-mobile" aria-label="Mobile navigation">
+          {links.map((l) => (
+            <Link key={l.href} href={l.href} onClick={() => setOpen(false)}>
+              {l.name}
             </Link>
-            <Link href="/technology/magnet" onClick={() => setOpen(false)}>
-              Magnet
-            </Link>
-          </div>
-          <Link href="/specialty-chemicals" onClick={() => setOpen(false)}>
-            Specialty chemicals ↗
-          </Link>
-          <Link href="/news" onClick={() => setOpen(false)}>
-            Wins & news ↗
-          </Link>
+          ))}
           <Link href="/contact" onClick={() => setOpen(false)}>
-            Contact CarbonM ↗
+            Talk to us
           </Link>
         </nav>
       )}

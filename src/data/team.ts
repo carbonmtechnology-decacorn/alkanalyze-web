@@ -23,19 +23,10 @@ export const team: TeamMember[] = [
     name: "Shashwat Sharma",
     role: "Co-founder & COO",
     education: "BITS Pilani, Hyderabad Campus",
-    bio: "Shashwat leads CarbonM's financing, partnerships, data-driven operations and execution systems. He works across capital strategy, partner development, plant operations, automation and business execution to help CarbonM move from laboratory validation to scalable industrial deployment.",
+    bio: "Shashwat leads CarbonM's financing, partnerships, data-driven operations and execution systems. He works across capital strategy, partner development, plant operations, automation and business execution to turn CarbonM's technology into industrial supply.",
     shortBio:
-      "Leads fundraising, financing, industrial partnerships, operations and execution systems that help CarbonM move from validation to deployment.",
+      "Leads fundraising, financing, industrial partnerships, operations and execution systems that turn CarbonM's technology into industrial supply.",
     image: "/team/shashwat-sharma-profile.jpg",
-  },
-  {
-    name: "Dr. Preeti Tomar",
-    role: "CTO — Chief Technical Officer",
-    education: "PhD, Shivaji University, Kolhapur",
-    bio: "Dr. Preeti Tomar leads CarbonM's technical development across chemistry, process validation, product quality and laboratory workflows. Her research background supports CarbonM's work on converting complex waste-derived hydrocarbon streams into cleaner, more consistent circular fuel/feedstock.",
-    shortBio:
-      "Leads chemistry, process validation and product-quality development, supporting CarbonM's technical pathway from lab to plant scale.",
-    image: "/team/preeti-tomar-profile.jpg",
   },
   {
     name: "Deepak Sharma",
@@ -69,9 +60,9 @@ export const team: TeamMember[] = [
     name: "Ashwini Choudry",
     role: "Associate Engineer",
     education: "MVJ College of Engineering, Bangalore",
-    bio: "Ashwini, who previously interned at DRDO, supports CarbonM's engineering execution across plant documentation, technical coordination, equipment workflows and day-to-day development tasks. Her work helps strengthen CarbonM's operating discipline as the company moves from prototyping toward pilot and FOAK deployment.",
+    bio: "Ashwini, who previously interned at DRDO, supports CarbonM's engineering execution across plant documentation, technical coordination, equipment workflows and day-to-day development tasks. Her work helps strengthen CarbonM's operating discipline as the company grows.",
     shortBio:
-      "Supports engineering execution, technical coordination, plant documentation and development workflows across CarbonM's pilot-scale work.",
+      "Supports engineering execution, technical coordination, plant documentation and development workflows across CarbonM's development work.",
     image: "/team/ashwini-choudry-profile.jpg",
   },
 ];
@@ -130,7 +121,6 @@ export const advisors: TeamMember[] = [
 export const imageFileMap = [
   ["Mihir Tomar Profile.jpg", "public/team/mihir-tomar-profile.jpg"],
   ["Shashwat Sharma Profile.jpg", "public/team/shashwat-sharma-profile.jpg"],
-  ["Preeti Tomar Profile.jpg", "public/team/preeti-tomar-profile.jpg"],
   ["Deepak Sharma Profile.jpg", "public/team/deepak-sharma-profile.jpg"],
   ["Sumant Jois Profile.jpg", "public/team/sumant-jois-profile.jpg"],
   ["Diya Agrawal Profile.jpg", "public/team/diya-agrawal-profile.jpg"],

@@ -1,51 +1,111 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { pathways } from "@/data/pathways";
-import Image from "next/image";
-import ApplicationShowcase from "@/components/ApplicationShowcase";
-import CTASection from "@/components/CTASection";
-import SectionHeader from "@/components/ui/SectionHeader";
-import { applications } from "@/data/applications";
+
+export const metadata: Metadata = {
+  title: "Applications",
+  description:
+    "Where CarbonM oil goes: LDO substitution in boilers and furnaces, refinery co-processing, circular naphtha for petrochemicals, and marine fuel in MGO and VLSFO applications.",
+  alternates: { canonical: "/applications" },
+};
+
+const uses = [
+  {
+    name: "FuelMax",
+    title: "Boilers, furnaces and LDO substitution",
+    body: "Clean, decontaminated oil that drops in where light diesel oil is burned today, and feeds refinery co-processing.",
+    fact: "Flash point 62°C",
+    href: "/pathways/p2fuel",
+  },
+  {
+    name: "NovaNaph",
+    title: "Refinery co-processing and petrochemicals",
+    body: "Naphtha-grade oil for refiners and crackers that turn it into the building blocks of new plastics.",
+    fact: "38 to 140°C boiling range",
+    href: "/pathways/p2naphtha",
+  },
+  {
+    name: "Marine",
+    title: "MGO and VLSFO applications",
+    body: "Low-sulphur, low-ash oil for marine fuel suppliers and operators looking to cut fossil content.",
+    fact: "Sulphur 0.02%",
+    href: "/pathways/p2marine",
+  },
+];
+
+const feeds = [
+  "PE-rich streams",
+  "PP-rich streams",
+  "PS-rich streams",
+  "Multilayer and low-value mixed plastic (MLP)",
+  "Plastic that would otherwise reach landfills or incinerators",
+];
 
 export default function ApplicationsPage() {
   return (
-    <div className="flex flex-col">
-      <section className="relative flex min-h-[76vh] items-center overflow-hidden pt-28 section-dark">
-        <div className="absolute inset-0">
-          <Image src="/heavy-industry.jpg" alt="Real heavy industrial facility using dense liquid energy" fill priority sizes="100vw" className="object-cover opacity-45" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#07110d] via-[#07110d]/90 to-[#07110d]/20" />
+    <div className="cm-page">
+      <section className="cm-page-hero">
+        <div className="cm-wrap">
+          <h1 className="cm-page-title">Waste plastic in. Industry-ready oil out.</h1>
+          <p className="cm-lede">
+            One clean oil serves several markets. Today it replaces fossil fuel and feedstock; next it
+            becomes specialty chemicals and SAF.
+          </p>
         </div>
-        <div className="absolute inset-0 subtle-grid" />
-        <div className="container relative z-10 mx-auto px-4 py-24 md:px-6">
-          <div className="max-w-5xl">
-            <span className="eyebrow border-emerald-300/20 bg-emerald-300/10 text-emerald-300">Applications</span>
-            <h1 className="mt-6 max-w-4xl text-4xl font-black tracking-tight text-white sm:text-5xl md:text-7xl leading-[1.02]">
-              Circular carbon for the sectors that still need dense liquid energy.
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300 md:text-xl">
-              CarbonM focuses on practical validation pathways for marine, industrial, cement, refining and petrochemical partners.
-            </p>
+      </section>
+
+      <section className="cm-band">
+        <div className="cm-wrap">
+          <h2 className="cm-h3">Working in industry today</h2>
+          <div className="cm-cards">
+            {uses.map((u) => (
+              <Link key={u.name} href={u.href} className="cm-card">
+                <h3>{u.name}</h3>
+                <strong style={{ fontFamily: "var(--cm-display)", fontWeight: 600 }}>{u.title}</strong>
+                <p>{u.body}</p>
+                <span className="cm-fact">{u.fact}</span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
 
-      <section className="section-cream py-24 md:py-32">
-        <div className="container mx-auto px-4 md:px-6">
-          <SectionHeader
-            label="Use cases"
-            title="Not generic demand. Specific industrial pathways."
-            subtitle="Each use case has its own fuel specification, safety requirements and qualification sequence. Refinery coprocessing and marine-fuel use must each be evaluated under the relevant technical rules."
-          />
-          <ApplicationShowcase applications={applications} />
+      <section className="cm-band cm-band-light">
+        <div className="cm-wrap cm-twocol">
+          <div>
+            <h2 className="cm-h2" style={{ fontSize: "clamp(2rem,4vw,3.4rem)" }}>
+              What we convert.
+            </h2>
+            <p className="cm-lede">
+              We take the plastic that mechanical recycling cannot: mixed, multilayer and contaminated waste.
+            </p>
+          </div>
+          <ul className="cm-list">
+            {feeds.map((f) => (
+              <li key={f}>{f}</li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      <section className="field-wrap py-16"><h2 className="text-4xl font-semibold tracking-tight">Four carbon pathways</h2><div className="route-links">{pathways.map(p=><Link key={p.slug} href={`/pathways/${p.slug}`} className="field-link">{p.code} — {p.name} ↗</Link>)}</div></section>
-      <CTASection
-        headline="Have an industrial or marine fuel pathway to validate?"
-        description="We are looking for partners in industrial thermal fuel, refinery coprocessing, marine fuel, waste supply, testing and investment."
-        primaryCTA={{ label: "Partner With Us", href: "/contact" }}
-        secondaryCTA={{ label: "Explore Technology", href: "/technology" }}
-      />
+      <section className="cm-band">
+        <div className="cm-wrap cm-twocol">
+          <div>
+            <span className="cm-chip">In development</span>
+            <h2 className="cm-h2" style={{ fontSize: "clamp(2rem,4vw,3.4rem)", marginTop: "1rem" }}>
+              Next: specialty chemicals and SAF.
+            </h2>
+          </div>
+          <div>
+            <p>
+              The same precursors refine into circular D40 to D100 solvents, lubricant base oils and
+              jet-range fuel.
+            </p>
+            <Link href="/specialty-chemicals" className="cm-textlink">
+              See what we are building
+            </Link>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

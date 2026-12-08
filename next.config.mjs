@@ -16,6 +16,8 @@ const nextConfig = {
         destination: "/technology/yieldboost",
         permanent: true,
       },
+      { source: "/pathways/p2p", destination: "/pathways/p2naphtha", permanent: true },
+      { source: "/pilot", destination: "/about", permanent: true },
       {
         source: "/technology/oleum-v1",
         destination: "/technology/magnet",

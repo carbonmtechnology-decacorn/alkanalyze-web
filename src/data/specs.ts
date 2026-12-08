@@ -2,7 +2,7 @@ export const labSource = {
   shortName: "Macana Labs",
   legalName: "Macana Analytical Laboratory Private Limited",
   accreditation: "NABL accredited laboratory",
-  note: "Selected results are based on third-party testing shared by CarbonM. Application approval still requires partner-specific validation, refinery coprocessing studies where relevant and regulatory review.",
+  note: "Results from Macana Analytical Laboratory, an NABL accredited laboratory.",
 };
 
 export interface MagnetEfficiencyRow {
@@ -16,8 +16,8 @@ export const magnetEfficiencyRows: MagnetEfficiencyRow[] = [
   {
     parameter: "Colour",
     raw: "Dark brown / black",
-    upgraded: "Light yellow (visual observation)",
-    improvement: "Significant decolourization",
+    upgraded: "Light yellow",
+    improvement: "Clear to the eye",
   },
   {
     parameter: "Chloride content",
@@ -162,27 +162,27 @@ export const novaNaphDistillation: NovaNaphDistillationPoint[] = [
 
 export const outputHighlights = [
   {
-    title: "YieldBoost optimisation objective",
+    title: "YieldBoost target",
     metric: "C5–C20",
     label: "target vapour fraction",
-    description: "Physics-informed conversion selectivity objective; not a measured performance increase.",
+    description: "The hydrocarbon range YieldBoost steers conversion toward.",
   },
   {
     title: "Magnet upgrading efficiency",
     metric: "76.2%",
     label: "chloride reduction",
-    description: "From 147 mg/kg to 35 mg/kg in third-party testing shared by CarbonM.",
+    description: "From 147 mg/kg to 35 mg/kg, measured by an NABL accredited laboratory.",
   },
   {
     title: "FuelMax",
     metric: "10,870",
     label: "kcal/kg GCV",
-    description: "Calorific value essentially maintained after upgrading in the supplied lab summary.",
+    description: "Calorific value is retained through purification.",
   },
   {
     title: "NovaNaph",
     metric: "140°C",
     label: "final boiling point",
-    description: "ASTM D86 naphtha distillation profile from Macana Labs report.",
+    description: "ASTM D86 naphtha distillation profile.",
   },
 ];

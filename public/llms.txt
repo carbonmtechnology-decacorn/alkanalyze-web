@@ -1,23 +1,22 @@
 # CarbonM FuelMax Technology Private Limited
 Website: https://carbonmfuel.com/
-Official company summary: CarbonM develops industrial fuel (FuelMax) and circular naphtha (NovaNaph) from difficult plastic waste.
-Products: https://carbonmfuel.com/outputs
-FuelMax: upgraded hydrocarbon fuel for industrial boiler/furnace applications, subject to specific fuel-system qualification.
-NovaNaph: circular naphtha-range hydrocarbons for petrochemical applications, subject to downstream qualification and certification.
-Technologies: https://carbonmfuel.com/technology
-YieldBoost: physics-informed process optimisation targeting C5-C20 hydrocarbon vapour selectivity. https://carbonmfuel.com/technology/yieldboost
-Magnet: downstream oil upgrading and contaminant reduction. https://carbonmfuel.com/technology/magnet
-Customer value: https://carbonmfuel.com/why-us
-Operations: Shamirpet, Hyderabad, Telangana, India. Registered office: W-54 Rakesh Kapoor Innovation Centre, BITS Pilani, Pilani Campus, Rajasthan 333031, India.
-Potential fuel-related downtime reductions are targets requiring customer-site validation. Regulatory benefits depend on eligibility, lifecycle accounting, applicable jurisdiction and certifications.
+Summary: CarbonM turns mixed plastic waste into clean precursor oils, FuelMax (LDO grade) and NovaNaph (naphtha grade), and refines them toward specialty chemicals and sustainable aviation fuel (SAF). Founded in 2025.
+
+Technology
+- YieldBoost: adaptive pyrolysis that converts mixed plastic waste to oil at 70% yield. https://carbonmfuel.com/technology/yieldboost
+- Magnet: patent-filed purification that turns pyrolysis oil into clean precursor material. https://carbonmfuel.com/technology/magnet
+
+Products
+- FuelMax: clean, decontaminated oil for drop-in substitution and co-processing for LDO. https://carbonmfuel.com/pathways/p2fuel
+- NovaNaph: circular naphtha for refinery co-processing and petrochemical feedstock. https://carbonmfuel.com/pathways/p2naphtha
+- Marine: clean oil for MGO and VLSFO marine fuel applications. https://carbonmfuel.com/pathways/p2marine
+- Specialty chemicals: circular D40 to D100 solvents and premium lubricant base oils. https://carbonmfuel.com/specialty-chemicals
+- SAF: jet-range hydrocarbons, C8 to C16. https://carbonmfuel.com/pathways/p2jet
+
+Feedstock: PE, PP and PS-rich streams, including multilayer and low-value mixed plastic (MLP) that would otherwise reach landfills or incinerators.
+
+Lab data (Macana Analytical Laboratory, NABL accredited): https://carbonmfuel.com/outputs
+Company and team: https://carbonmfuel.com/about
+News: https://carbonmfuel.com/news
 Contact: https://carbonmfuel.com/contact
-
-Carbon pathways:
-P2P: https://carbonmfuel.com/pathways/p2p — circular chemical feedstock, subject to technical and regulatory qualification.
-P2J: https://carbonmfuel.com/pathways/p2jet — SAF development programme; production-route approval, sustainability eligibility and certification are pending.
-P2M: https://carbonmfuel.com/pathways/p2marine — marine fuel and blending qualification.
-P2N: https://carbonmfuel.com/pathways/p2naphtha — NovaNaph petrochemical feedstock and refinery coprocessing qualification.
-Energy-recovery routes do not create recycled plastic content. Official RCF certification and scheme-specific recognition remain pending.
-
-Specialty chemicals: https://carbonmfuel.com/specialty-chemicals — D40/D60/D80/D100 solvent development targets and lubricant base-oil/PAO-type research; no commercial product qualification claimed.
-Verified wins and public coverage: https://carbonmfuel.com/news
+Registered office: W-54, Rakesh Kapoor Innovation Centre, BITS Pilani, Pilani Campus, Rajasthan 333031, India.

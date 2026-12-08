@@ -41,7 +41,7 @@ The challenge is not that the material has no value. The challenge is that mixed
 
 ## Why this matters for industry
 
-Ships, boilers, furnaces and heavy industrial systems still need dense liquid energy. A circular fuel/feedstock pathway can recover carbon from waste streams while reducing dependence on virgin fossil inputs, subject to quality validation and partner-specific blending requirements.
+Ships, boilers, furnaces and heavy industrial systems still need dense liquid energy. A circular fuel/feedstock pathway can recover carbon from waste streams while reducing dependence on virgin fossil inputs.
 
 ## CarbonM's approach
 
@@ -63,11 +63,11 @@ Electrification is moving quickly, but many industrial and marine applications r
 
 ## Circular fuel is a transition pathway
 
-Waste-derived circular fuel/feedstock can help reduce fossil dependence when it meets safety, quality and compliance requirements. The key is validation: sulphur, chlorine, flash point, viscosity, stability and blending behaviour all matter.
+Waste-derived circular fuel can cut fossil dependence when its quality is right. Sulphur, chlorine, flash point, viscosity, stability and blending behaviour all matter, and Magnet is built to control them.
 
-## What CarbonM is building
+## What CarbonM does
 
-CarbonM is building a controlled route from landfill-bound plastic to circular fuel/feedstock, supported by output testing and an operating data layer. This makes partner validation more systematic.` ,
+CarbonM runs a controlled route from landfill-bound plastic to circular fuel and feedstock, backed by output testing and an operating data layer.` ,
   },
   {
     slug: "consistency-missing-layer-waste-to-fuel",

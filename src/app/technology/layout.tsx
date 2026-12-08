@@ -1,3 +1,12 @@
 import type { Metadata } from "next";
-export const metadata:Metadata={title:"YieldBoost and Magnet | CarbonM Technology",description:"Explore CarbonM's proprietary YieldBoost physics-informed process optimisation and Magnet contaminant-reduction oil upgrading technologies.",alternates:{canonical:"/technology"}};
-export default function TechnologyLayout({children}:{children:React.ReactNode}){return children;}
+
+export const metadata: Metadata = {
+  title: "Technology",
+  description:
+    "YieldBoost converts mixed plastic waste to oil at 70% yield. Magnet purifies it into clean FuelMax and NovaNaph precursors for specialty chemicals and SAF.",
+  alternates: { canonical: "/technology" },
+};
+
+export default function TechnologyLayout({ children }: { children: React.ReactNode }) {
+  return children;
+}

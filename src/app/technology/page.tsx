@@ -1,101 +1,77 @@
-"use client";
-
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import { motion } from "framer-motion";
-import { Button } from "@/components/ui/Button";
-import ScrollReveal from "@/components/ui/ScrollReveal";
-import SectionHeader from "@/components/ui/SectionHeader";
-import TechnologyCard from "@/components/TechnologyCard";
-import ProcessFlow from "@/components/ProcessFlow";
-import CTASection from "@/components/CTASection";
-import { integrationPillars, technologies } from "@/data/technologies";
+import { stages } from "@/data/story";
+import { proofPoints } from "@/data/story";
 
 export default function TechnologyPage() {
   return (
-    <div className="flex flex-col">
-      <section className="relative flex min-h-[80vh] items-center overflow-hidden pt-28 section-dark">
-        <div className="absolute inset-0">
-          <Image src="/clean-reactor.jpg" alt="Real industrial processing equipment representing Magnet" fill priority sizes="100vw" className="object-cover opacity-45" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#07110d] via-[#07110d]/90 to-[#07110d]/20" />
-        </div>
-        <div className="absolute inset-0 subtle-grid" />
-        <div className="container relative z-10 mx-auto px-4 py-24 md:px-6">
-          <motion.div initial={false} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="max-w-5xl">
-            <span className="eyebrow border-emerald-300/20 bg-emerald-300/10 text-emerald-300">Technology</span>
-            <h1 className="mt-6 max-w-4xl text-4xl font-black tracking-tight text-white sm:text-5xl md:text-7xl leading-[1.02]">
-              YieldBoost optimises. Magnet upgrades.
-            </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300 md:text-xl">
-              Physics-informed process optimisation and selective downstream oil upgrading for circular industrial and petrochemical hydrocarbons.
-            </p>
-            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <Button size="lg" variant="secondary" asChild>
-                <Link href="/technology/yieldboost">
-                  YieldBoost
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </Button>
-              <Button size="lg" variant="light" asChild>
-                <Link href="/technology/magnet">Magnet</Link>
-              </Button>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      <section className="section-cream py-24 md:py-32">
-        <div className="container mx-auto px-4 md:px-6">
-          <SectionHeader
-            label="How it works"
-            title="From landfill-bound plastic to circular industrial fuel."
-            subtitle="A six-stage conversion and upgrading process supported by YieldBoost and Magnet."
-          />
-          <ProcessFlow />
-        </div>
-      </section>
-
-      <section className="bg-background py-24 md:py-32">
-        <div className="container mx-auto space-y-28 px-4 md:px-6">
-          <TechnologyCard {...technologies.yieldboost} description={technologies.yieldboost.fullDescription} />
-          <TechnologyCard {...technologies.magnet} description={technologies.magnet.fullDescription} reverse />
-        </div>
-      </section>
-
-      <section className="section-dark py-24 md:py-32">
-        <div className="container mx-auto px-4 md:px-6">
-          <SectionHeader
-            label="Integration"
-            title="The stack turns variability into measured control."
-            subtitle="The point is not one reactor or one dashboard. It is the operating loop between waste, process and output quality."
-            dark
-          />
-          <div className="divide-y divide-white/10 border-y border-white/10">
-            {integrationPillars.map((item, i) => {
-              const Icon = item.icon;
-              return (
-                <ScrollReveal key={item.title} delay={i * 0.04}>
-                  <div className="group grid gap-5 py-7 md:grid-cols-[4rem_0.38fr_0.62fr] md:items-center">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full border border-emerald-300/20 bg-emerald-300/10 text-emerald-200 transition-transform group-hover:scale-105">
-                      <Icon className="h-5 w-5" strokeWidth={1.7} />
-                    </div>
-                    <h3 className="text-xl font-black tracking-tight text-white">{item.title}</h3>
-                    <p className="text-sm leading-7 text-slate-300 md:text-base">{item.description}</p>
-                  </div>
-                </ScrollReveal>
-              );
-            })}
+    <div className="cm-page">
+      <section className="cm-page-hero">
+        <div className="cm-wrap">
+          <h1 className="cm-page-title">YieldBoost converts. Magnet purifies.</h1>
+          <p className="cm-lede">
+            Two technologies take mixed plastic waste to clean precursor oils, and from there to
+            specialty chemicals and sustainable aviation fuel.
+          </p>
+          <div className="cm-hero-actions" style={{ opacity: 1, animation: "none" }}>
+            <Link href="/technology/yieldboost" className="cm-btn">
+              YieldBoost
+            </Link>
+            <Link href="/technology/magnet" className="cm-btn cm-btn-ghost">
+              Magnet
+            </Link>
           </div>
         </div>
       </section>
 
-      <CTASection
-        headline="Ready to validate CarbonM's technology with your waste or fuel system?"
-        description="Whether you are an industrial fuel buyer, refinery, petrochemical user or waste supplier, we can discuss an application-specific pathway."
-        primaryCTA={{ label: "Partner With Us", href: "/contact" }}
-        secondaryCTA={{ label: "See Applications", href: "/applications" }}
-      />
+      <section className="cm-band cm-band-light">
+        <div className="cm-wrap">
+          <dl className="cm-proof" style={{ margin: 0, borderTop: 0 }}>
+            {proofPoints.map((p) => (
+              <div key={p.label}>
+                <dt>{p.value}</dt>
+                <dd>{p.label}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <section className="cm-band">
+        <div className="cm-wrap cm-twocol">
+          <h2 className="cm-h2" style={{ fontSize: "clamp(2rem,4vw,3.4rem)" }}>
+            From waste to molecules, in six steps.
+          </h2>
+          <ol className="cm-steps">
+            {stages.map((s) => (
+              <li key={s.id}>
+                <Link href={s.href} style={{ color: "inherit", textDecoration: "none" }}>
+                  {s.title}
+                </Link>
+                <span style={{ display: "block", fontFamily: "var(--cm-body)", fontWeight: 400, fontSize: "1.05rem", color: "var(--cm-muted)" }}>
+                  {s.chain}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="cm-band">
+        <div className="cm-wrap cm-cards">
+          <Link href="/technology/yieldboost" className="cm-card">
+            <h3>YieldBoost</h3>
+            <p>Adaptive pyrolysis control that raises oil yield from mixed plastic waste.</p>
+          </Link>
+          <Link href="/technology/magnet" className="cm-card">
+            <h3>Magnet</h3>
+            <p>Patent-filed purification that turns pyrolysis oil into clean precursor material.</p>
+          </Link>
+          <Link href="/outputs" className="cm-card">
+            <h3>Lab data</h3>
+            <p>Third-party results for Magnet, FuelMax and NovaNaph.</p>
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

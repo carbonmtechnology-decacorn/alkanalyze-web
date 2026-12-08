@@ -26,12 +26,14 @@ npm run build
 npm run start
 ```
 
-GitHub Actions also runs Chromium desktop/mobile interaction checks, axe accessibility checks, a no-JavaScript navigation/evidence pass, and a separate `next dev` smoke test on localhost. Screenshots, traces and JSON reports are attached to the workflow run.
+GitHub Actions runs a Chromium desktop and mobile smoke test (routes, overflow, axe, removed-wording guard, film stages, contact CTAs) and a separate `next dev` smoke test. Screenshots, traces and JSON reports are attached to the workflow run.
 
 ## Content and assets
 
-- `src/data/pathways.ts`: P2P, P2J, P2M and P2N technical content. Canonical slugs remain `p2p`, `p2jet`, `p2marine`, `p2naphtha`.
-- `src/data/recognition.ts`: source-linked wins and news. Add published features only after checking the original source.
-- Specialty solvents, lubricant base oils and SAF are development programmes, not certified products.
-- `public/carbonm-pilot.webp` and `public/magnet-comparison.webp` are original CarbonM photographs. Sample appearance is not a contaminant measurement.
-- See `docs/qa` for review evidence. Keep review in the draft PR; do not merge into `main` without approval.
+- `src/data/story.ts`: the six-stage process story, proof points, Magnet results and "today" applications used on the homepage.
+- `src/data/pathways.ts`: FuelMax (`p2fuel`), NovaNaph (`p2naphtha`), marine (`p2marine`) and SAF (`p2jet`). `/pathways/p2p` redirects to `p2naphtha`.
+- `src/data/specs.ts`: measured laboratory values (Macana Analytical Laboratory, NABL accredited). Change numbers only from a lab report.
+- `src/data/recognition.ts`: source-linked wins and news. Add features only after checking the original source.
+- Homepage film: see `public/film/README.md`. Set `filmAssets` in `src/data/story.ts` once the files are in place.
+- Contact form posts to `/api/contact`. Set `RESEND_API_KEY` (and optionally `CONTACT_TO`, `CONTACT_FROM`) in Vercel so enquiries arrive by email. Without the key the form opens the visitor's email app instead.
+- Nothing merges into `main` without approval.

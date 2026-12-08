@@ -1,123 +1,113 @@
-export const pathways = [
+export type Pathway = {
+  slug: "p2fuel" | "p2naphtha" | "p2marine" | "p2jet";
+  code: string;
+  name: string;
+  tone: "amber" | "mint" | "sky";
+  status: "Available today" | "In development";
+  headline: string;
+  description: string;
+  body: string[];
+  facts: { label: string; value: string }[];
+  steps: string[];
+  uses: string[];
+  cta: string;
+  topic: string;
+};
+
+export const pathways: Pathway[] = [
   {
-    slug: "p2p",
-    code: "P2P",
-    name: "Plastic to Plastic",
-    word: "Material.",
-    category: "Circular chemical feedstock",
-    image: "/circular-economy.jpg",
-    alt: "Recovered plastic materials illustrating a potential return to polymer production",
-    intro: "Give recovered carbon another material life.",
+    slug: "p2fuel",
+    code: "P2F",
+    name: "Plastic to Fuel",
+    tone: "amber",
+    status: "Available today",
+    headline: "FuelMax: clean, drop-in light diesel oil from plastic waste.",
     description:
-      "A route from difficult plastic streams to qualified petrochemical feedstocks, then back into polymers through downstream partners.",
-    technical:
-      "Plastic-derived hydrocarbons need contaminant control, an accepted boiling range and downstream conversion before they can become new polymer raw materials. This is a chemical-feedstock route; burning the output for energy does not produce recycled plastic content.",
-    stages: [
-      "Characterise recovered hydrocarbons",
-      "Meet the petrochemical partner's feedstock envelope",
-      "Convert through accepted chemical processing",
-      "Verify traceability and recycled-content accounting",
+      "FuelMax is our LDO-grade precursor oil. Magnet removes the contaminants that stop pyrolysis oil from working in industrial equipment, so what remains behaves like the fuel it replaces.",
+    body: [
+      "FuelMax is made from mixed plastic waste that would otherwise reach landfills or incinerators. YieldBoost converts it to oil, and Magnet decontaminates that oil.",
+      "The result is a drop-in substitute for LDO in boilers and furnaces, and a feed for refinery co-processing.",
     ],
-    checks: [
-      "Halogens, metals and other catalyst poisons",
-      "Boiling distribution and hydrocarbon composition",
-      "Partner acceptance and chain of custody",
+    facts: [
+      { label: "Flash point", value: "62°C" },
+      { label: "Sulphur", value: "0.02%" },
+      { label: "Carbon residue", value: "0.18%" },
+      { label: "Calorific value", value: "10,870 kcal/kg" },
     ],
-    boundary:
-      "Technical acceptance, regulatory classification and recognised chain-of-custody accounting are required. CarbonM does not claim certified recycled content today.",
-    cta: "Discuss circular feedstock",
-    accent: "mint",
-    related: "NovaNaph / petrochemical partners",
-  },
-  {
-    slug: "p2jet",
-    code: "P2J",
-    name: "Plastic to Jet",
-    word: "Flight.",
-    category: "SAF development programme",
-    image: null,
-    alt: "Engineering illustration of the aviation-fuel development pathway",
-    intro: "Developing a route to sustainable aviation fuel.",
-    description:
-      "CarbonM’s aviation programme targets SAF through further hydrocarbon upgrading, approved production pathways and finished-fuel qualification.",
-    technical:
-      "A jet-range boiling cut is not automatically jet fuel. Further upgrading, fractionation and composition control would be needed, followed by an accepted production route and finished-fuel testing. Fossil-derived waste plastic is not inherently renewable, and any recycled-carbon fuel recognition is scheme-specific.",
-    stages: [
-      "Characterise aviation-range hydrocarbons",
-      "Evaluate further refinery upgrading",
-      "Assess applicable aviation production-route requirements",
-      "Test and qualify the finished fuel with partners",
-    ],
-    checks: [
-      "Freezing point, flash point and thermal stability",
-      "Aromatics, composition and contaminants",
-      "Accepted production route and lifecycle eligibility",
-    ],
-    boundary:
-      "SAF remains in development; production-route approval, sustainability eligibility and finished-fuel certification have not been achieved. Internal LCA and third-party assessment support an RCF position in principle; official certification and scheme-specific recognition remain pending.",
-    cta: "Discuss SAF development",
-    accent: "sky",
-    related: "Refinery / aviation research partners",
-  },
-  {
-    slug: "p2marine",
-    code: "P2M",
-    name: "Plastic to Marine",
-    word: "Voyage.",
-    category: "Marine fuel qualification",
-    image: "/ship-marine.jpg",
-    alt: "Commercial tanker and port infrastructure illustrating marine fuel supply chains",
-    intro: "A new carbon route. A demanding operating environment.",
-    description:
-      "Hydrocarbon fractions for potential marine blending and supply-chain qualification with fuel partners.",
-    technical:
-      "Marine qualification must consider the complete blend: stability, compatibility, ignition and combustion behaviour, contaminants and safe handling. A promising individual sample does not demonstrate that a finished bunker fuel meets all applicable specification and operator requirements.",
-    stages: [
-      "Characterise the candidate fraction",
-      "Evaluate blend stability and compatibility",
-      "Confirm applicable marine fuel requirements",
-      "Complete partner testing and supply-chain acceptance",
-    ],
-    checks: [
-      "Flash point, sulphur and handling properties",
-      "Stability, sediment and blend compatibility",
-      "Engine, operator and supply-chain acceptance",
-    ],
-    boundary:
-      "Marine fuel use remains subject to the relevant specification, equipment approval and partner trials. No bunker-fuel approval or automatic emissions exemption is asserted.",
-    cta: "Discuss marine qualification",
-    accent: "sky",
-    related: "FuelMax / marine blending partners",
+    steps: ["Plastic waste in", "YieldBoost pyrolysis", "Magnet purification", "FuelMax out"],
+    uses: ["Boilers and furnaces", "Drop-in LDO substitution", "Refinery co-processing"],
+    cta: "Discuss FuelMax",
+    topic: "FuelMax",
   },
   {
     slug: "p2naphtha",
     code: "P2N",
     name: "Plastic to Naphtha",
-    word: "Molecule.",
-    category: "NovaNaph / naphtha-range feedstock",
-    image: "/clean-reactor.jpg",
-    alt: "Petrochemical processing infrastructure illustrating downstream NovaNaph qualification",
-    intro: "A measured cut. A route into chemical value chains.",
+    tone: "mint",
+    status: "Available today",
+    headline: "NovaNaph: circular naphtha that takes plastic back to plastic.",
     description:
-      "NovaNaph is CarbonM's naphtha-range hydrocarbon stream for petrochemical qualification and potential refinery coprocessing.",
-    technical:
-      "Boiling-range data establish one part of a feedstock profile. Cracker or refinery acceptance also depends on hydrocarbon composition, olefins, halogens, metals and other contaminants. Refinery coprocessing requires partner-specific studies; naphtha-range distillation alone does not establish a drop-in feedstock.",
-    stages: [
-      "Measure distillation and composition",
-      "Upgrade toward the receiving specification",
-      "Evaluate refinery coprocessing or cracker intake",
-      "Agree traceability and downstream product accounting",
+      "NovaNaph is our naphtha-grade precursor oil. It feeds refinery co-processing and petrochemical crackers, which turn it into the building blocks of new plastics.",
+    body: [
+      "Naphtha is where waste plastic rejoins the petrochemical chain. NovaNaph gives crackers and refiners a circular carbon source they can use alongside their existing feed.",
+      "From the same stream we are developing the solvents, base oils and aviation fuel that sit further along the value chain.",
     ],
-    checks: [
-      "Distillation profile and hydrocarbon composition",
-      "Halogens, silicon, metals and stability",
-      "Receiving-unit specification and trial protocol",
+    facts: [
+      { label: "Initial boiling point", value: "38°C" },
+      { label: "50% recovery", value: "94°C" },
+      { label: "Final boiling point", value: "140°C" },
+      { label: "Test method", value: "ASTM D86" },
     ],
-    boundary:
-      "NovaNaph is a feedstock candidate, subject to technical and regulatory qualification. Circular-content recognition is separate from fuel or energy recovery.",
-    cta: "Discuss NovaNaph qualification",
-    accent: "amber",
-    related: "NovaNaph / refinery and petrochemical partners",
+    steps: ["Plastic waste in", "YieldBoost pyrolysis", "Magnet purification", "NovaNaph cut"],
+    uses: ["Refinery co-processing", "Petrochemical feedstock", "Circular plastics"],
+    cta: "Discuss NovaNaph",
+    topic: "NovaNaph",
   },
-] as const;
-export type Pathway = (typeof pathways)[number];
+  {
+    slug: "p2marine",
+    code: "P2M",
+    name: "Plastic to Marine",
+    tone: "sky",
+    status: "Available today",
+    headline: "Clean oil for marine fuel: MGO and VLSFO applications.",
+    description:
+      "Magnet-purified oil is clean and decontaminated enough to serve marine fuel applications, in MGO and VLSFO grades.",
+    body: [
+      "Marine operators need fuel that is low in sulphur, stable and free of the contaminants that foul engines and filters.",
+      "Our purified oil brings those properties from a waste-plastic source, giving suppliers a lower-fossil option for MGO and VLSFO.",
+    ],
+    facts: [
+      { label: "Sulphur", value: "0.02%" },
+      { label: "Flash point", value: "62°C" },
+      { label: "Ash", value: "Below 0.01%" },
+      { label: "Water", value: "Below 0.01%" },
+    ],
+    steps: ["Plastic waste in", "YieldBoost pyrolysis", "Magnet purification", "Marine-grade oil out"],
+    uses: ["MGO applications", "VLSFO applications", "Bunker supply chains"],
+    cta: "Discuss marine fuel",
+    topic: "Marine fuel",
+  },
+  {
+    slug: "p2jet",
+    code: "P2J",
+    name: "Plastic to Jet",
+    tone: "sky",
+    status: "In development",
+    headline: "Sustainable aviation fuel from the plastic that was heading to landfill.",
+    description:
+      "SAF is the destination we are building toward. Further upgrading takes our clean precursors into the jet range, C8 to C16.",
+    body: [
+      "Aviation has few alternatives to liquid fuel. Waste plastic is a large, local, carbon-rich feedstock, and our precursor oils are already clean enough to upgrade.",
+      "Additional processing of FuelMax and NovaNaph targets jet-range hydrocarbons for sustainable aviation fuel.",
+    ],
+    facts: [
+      { label: "Target range", value: "C8 to C16" },
+      { label: "Starting point", value: "Magnet-purified precursors" },
+      { label: "Route", value: "Additional upgrading" },
+    ],
+    steps: ["Clean precursor oil", "Further upgrading", "Jet-range fraction", "SAF"],
+    uses: ["Aviation fuel blending", "Recycled-carbon fuel route"],
+    cta: "Discuss SAF",
+    topic: "SAF",
+  },
+];

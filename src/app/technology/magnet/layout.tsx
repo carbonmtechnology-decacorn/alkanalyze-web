@@ -1,3 +1,12 @@
 import type { Metadata } from "next";
-export const metadata:Metadata={title:"Magnet | Plastic Pyrolysis Oil Upgrading & Contaminant Removal",description:"CarbonM Magnet is a proprietary downstream upgrading platform that reduces contaminants in plastic-derived oil for FuelMax and NovaNaph applications.",alternates:{canonical:"/technology/magnet"}};
-export default function Layout({children}:{children:React.ReactNode}){return children;}
+
+export const metadata: Metadata = {
+  title: "Magnet",
+  description:
+    "Magnet purifies plastic pyrolysis oil into clean precursor material: 76% less chloride, 67% less micro carbon residue, 53% lower acidity. Patent filed.",
+  alternates: { canonical: "/technology/magnet" },
+};
+
+export default function Layout({ children }: { children: React.ReactNode }) {
+  return children;
+}
