@@ -361,6 +361,9 @@ const check = (name, value, detail) => {
       if (route === "/news") {
         await page.locator("#recognition").scrollIntoViewIfNeeded();
         await shot("desktop-news-recognition");
+        await page
+          .locator("#recognition")
+          .screenshot({ path: out + "/desktop-recognition-full.png" });
       }
       if (route === "/specialty-chemicals") {
         await page.locator("#solvents").scrollIntoViewIfNeeded();
@@ -489,6 +492,26 @@ const check = (name, value, detail) => {
           await shot("mobile" + route.replaceAll("/", "-"));
         }
       }
+    }
+    for (const route of [
+      "/news",
+      "/specialty-chemicals",
+      "/pathways/p2jet",
+      "/outputs",
+    ]) {
+      await goto(route);
+      await noOverflow("320px " + route);
+      check(
+        "Heading stays inside content margins " + route,
+        await page
+          .locator("h1")
+          .evaluate(
+            (e) =>
+              e.getBoundingClientRect().right <= innerWidth - 12 &&
+              e.scrollWidth <= e.clientWidth + 1,
+          ),
+      );
+      await shot("320" + route.replaceAll("/", "-"));
     }
     await page.emulateMedia({ reducedMotion: "reduce" });
     await goto("/");

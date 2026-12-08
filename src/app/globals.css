@@ -1477,7 +1477,7 @@ article[id] {
     gap: 35px;
   }
   .route-hero h1 {
-    font-size: 58px;
+    font-size: clamp(38px, 12vw, 58px);
   }
   .route-hero-media {
     aspect-ratio: 1.3;
