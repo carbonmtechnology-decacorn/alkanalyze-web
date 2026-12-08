@@ -358,6 +358,14 @@ const check = (name, value, detail) => {
         missingAnchors.length === 0,
         missingAnchors,
       );
+      if (route === "/news") {
+        await page.locator("#recognition").scrollIntoViewIfNeeded();
+        await shot("desktop-news-recognition");
+      }
+      if (route === "/specialty-chemicals") {
+        await page.locator("#solvents").scrollIntoViewIfNeeded();
+        await shot("desktop-specialty-programmes");
+      }
       if (route === "/outputs") {
         const expected = [
           ["YieldBoost optimisation", "C5–C20", "intelligence-ml"],

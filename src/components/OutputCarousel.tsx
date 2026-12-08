@@ -113,7 +113,11 @@ export default function OutputCarousel() {
               <figure className="evidence-photo">
                 <Image
                   src={slide.image}
-                  alt={slide.title}
+                  alt={
+                    index === 1
+                      ? "Original CarbonM sample photograph: dark untreated pyrolysis oil on the left, amber-yellow Magnet-upgraded oil on the right"
+                      : slide.title
+                  }
                   fill
                   sizes="(min-width:1024px) 45vw, 100vw"
                   className="object-cover"
