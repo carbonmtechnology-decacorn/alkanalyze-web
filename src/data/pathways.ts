@@ -31,19 +31,19 @@ export const pathways = [
   },
   {
     slug: "p2jet",
-    code: "P2Jet",
+    code: "P2J",
     name: "Plastic to Jet",
     word: "Flight.",
-    category: "Aviation precursor research",
+    category: "SAF development programme",
     image: null,
-    alt: "Engineering illustration of an aviation precursor pathway",
-    intro: "The ambition is flight. The work starts upstream.",
+    alt: "Engineering illustration of the aviation-fuel development pathway",
+    intro: "Developing a route to sustainable aviation fuel.",
     description:
-      "Exploring plastic-derived hydrocarbon precursors for further refinery processing and aviation-fuel qualification.",
+      "CarbonM’s aviation programme targets SAF through further hydrocarbon upgrading, approved production pathways and finished-fuel qualification.",
     technical:
       "A jet-range boiling cut is not automatically jet fuel. Further upgrading, fractionation and composition control would be needed, followed by an accepted production route and finished-fuel testing. Fossil-derived waste plastic is not inherently renewable, and any recycled-carbon fuel recognition is scheme-specific.",
     stages: [
-      "Characterise a potential precursor stream",
+      "Characterise aviation-range hydrocarbons",
       "Evaluate further refinery upgrading",
       "Assess applicable aviation production-route requirements",
       "Test and qualify the finished fuel with partners",
@@ -54,14 +54,14 @@ export const pathways = [
       "Accepted production route and lifecycle eligibility",
     ],
     boundary:
-      "Development pathway only. CarbonM is not offering certified jet fuel or SAF. Internal LCA and third-party assessment support an RCF position in principle; official certification and scheme-specific recognition remain pending.",
-    cta: "Discuss aviation precursor R&D",
+      "SAF remains in development; production-route approval, sustainability eligibility and finished-fuel certification have not been achieved. Internal LCA and third-party assessment support an RCF position in principle; official certification and scheme-specific recognition remain pending.",
+    cta: "Discuss SAF development",
     accent: "sky",
     related: "Refinery / aviation research partners",
   },
   {
     slug: "p2marine",
-    code: "P2Marine",
+    code: "P2M",
     name: "Plastic to Marine",
     word: "Voyage.",
     category: "Marine fuel qualification",
@@ -91,7 +91,7 @@ export const pathways = [
   },
   {
     slug: "p2naphtha",
-    code: "P2Naphtha",
+    code: "P2N",
     name: "Plastic to Naphtha",
     word: "Molecule.",
     category: "NovaNaph / naphtha-range feedstock",

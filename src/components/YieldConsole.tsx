@@ -45,12 +45,12 @@ export default function YieldConsole() {
       <div className="yield-layout">
         <div>
           <h2>
-            Engineer the
+            Optimise conversion
             <br />
-            <em>distribution.</em>
+            <em>with YieldBoost.</em>
           </h2>
           <p className="section-lead">
-            More insight into what leaves the reactor.
+            Target a higher share of useful C5–C20 hydrocarbons.
           </p>
           <p>
             Physics-informed optimisation combines kinetics, sensor data and

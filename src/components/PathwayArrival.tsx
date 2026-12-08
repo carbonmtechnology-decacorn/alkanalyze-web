@@ -5,7 +5,7 @@ import { useEffect } from "react";
  * originating selector is several screens down the homepage. */
 export default function PathwayArrival({ slug }: { slug: string }) {
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    if (!window.location.hash) window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }, [slug]);
   return null;
 }
