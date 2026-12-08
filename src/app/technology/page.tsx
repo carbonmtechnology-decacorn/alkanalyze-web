@@ -7,7 +7,7 @@ export default function TechnologyPage() {
   return (
     <div className="cm-page">
       <section className="cm-page-hero" data-media>
-        <HeroMedia image="/img/technology.jpg" />
+        <HeroMedia image="/img/technology.jpg" video="/img/technology.mp4" />
         <div className="cm-wrap">
           <h1 className="cm-page-title">YieldBoost converts. Magnet purifies.</h1>
           <p className="cm-lede">

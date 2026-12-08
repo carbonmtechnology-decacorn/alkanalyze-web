@@ -45,7 +45,7 @@ export default function ApplicationsPage() {
   return (
     <div className="cm-page">
       <section className="cm-page-hero" data-media>
-        <HeroMedia image="/img/marine.jpg" />
+        <HeroMedia image="/img/marine.jpg" video="/img/marine.mp4" />
         <div className="cm-wrap">
           <h1 className="cm-page-title">Waste plastic in. Industry-ready oil out.</h1>
           <p className="cm-lede">

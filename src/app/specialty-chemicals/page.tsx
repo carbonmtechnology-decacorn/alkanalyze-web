@@ -21,7 +21,7 @@ export default function SpecialtyChemicalsPage() {
   return (
     <div className="cm-page">
       <section className="cm-page-hero" data-tone="mint" data-media style={{ minHeight: "78svh", display: "flex", alignItems: "flex-end" }}>
-        <HeroMedia image="/img/specialty.jpg" />
+        <HeroMedia image="/img/specialty.jpg" video="/img/specialty.mp4" />
         <ChainField stage={4} intensity={0.8} className="cm-hero-chains" />
         <div className="cm-wrap" style={{ position: "relative" }}>
           <span className="cm-chip">In development</span>
