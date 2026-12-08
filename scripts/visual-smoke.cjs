@@ -132,26 +132,36 @@ const check = (name, value, detail) => {
       "Hero pathway anchor",
       await page.locator("#pathways h2").isVisible(),
     );
-    for (const [i, slug] of [
-      "p2p",
-      "p2jet",
-      "p2marine",
-      "p2naphtha",
-    ].entries()) {
-      const tab = page.locator("#pathway-tab-" + slug);
-      await tab.click();
-      check(
-        "Pathway selected " + slug,
-        (await tab.getAttribute("aria-selected")) === "true",
+    await page.locator(".pathway-heading-link").click();
+    await page.waitForFunction(
+      () =>
+        location.hash === "#pathway-controls" &&
+        Math.abs(
+          document.querySelector("#pathway-controls").getBoundingClientRect()
+            .top - 110,
+        ) < 8,
+    );
+    check("Choose the pathway heading scrolls to controls", true);
+    for (const slug of ["p2p", "p2jet", "p2marine", "p2naphtha"]) {
+      const tile = page.locator("#pathway-tab-" + slug);
+      await tile.hover();
+      await page.waitForFunction(
+        (slug) =>
+          document.querySelector("#pathway-tab-" + slug).dataset.preview ===
+          "true",
+        slug,
       );
       check(
-        "Pathway panel " + slug,
+        "Pathway hover changes preview " + slug,
         await page.locator("#pathway-panel-" + slug).isVisible(),
       );
-      await page.locator("#pathway-panel-" + slug + " .field-link").click();
+      await tile.click();
       await page.waitForURL(base + "/pathways/" + slug);
       await page.waitForLoadState("networkidle");
-      check("Pathway route " + slug, page.url().endsWith("/pathways/" + slug));
+      check(
+        "One-click pathway route " + slug,
+        page.url().endsWith("/pathways/" + slug),
+      );
       check(
         "Pathway begins at heading " + slug,
         await page
@@ -170,24 +180,43 @@ const check = (name, value, detail) => {
           await page.locator(".route-hero .field-button").getAttribute("href")
         ).startsWith("mailto:"),
       );
+      for (const id of [
+        "route-overview",
+        "route-qualification",
+        "route-contact",
+      ]) {
+        await page.locator(`.route-section-nav a[href="#${id}"]`).click();
+        await page.waitForFunction(
+          (id) =>
+            location.hash === "#" + id &&
+            document.querySelector("#" + id).getBoundingClientRect().top >=
+              90 &&
+            document.querySelector("#" + id).getBoundingClientRect().top <
+              innerHeight - 50,
+          id,
+        );
+        check(
+          "Pathway section scroll " + slug + "/" + id,
+          await page.evaluate(() => scrollY > 100),
+        );
+      }
       await goto("/#pathways");
     }
-    await page.locator("#pathway-tab-p2p").click();
-    await page.locator("#pathway-tab-p2p").press("ArrowRight");
-    check(
-      "Pathway keyboard arrow",
-      (await page
-        .locator("#pathway-tab-p2jet")
-        .getAttribute("aria-selected")) === "true",
+    await page.locator("#pathway-tab-p2naphtha").focus();
+    await page.waitForFunction(
+      () =>
+        document.querySelector("#pathway-tab-p2naphtha").dataset.preview ===
+        "true",
     );
-    await page.locator("#pathway-tab-p2jet").press("End");
     check(
-      "Pathway keyboard End",
-      (await page
-        .locator("#pathway-tab-p2naphtha")
-        .getAttribute("aria-selected")) === "true",
+      "Keyboard focus changes pathway preview",
+      await page.locator("#pathway-panel-p2naphtha").isVisible(),
     );
     await shot("desktop-pathways");
+    await page.locator("#pathway-tab-p2naphtha").press("Enter");
+    await page.waitForURL(base + "/pathways/p2naphtha");
+    check("Keyboard Enter opens pathway", true);
+    await goto("/");
     for (const n of [0, 2, 4, 5, 0]) {
       const article = page.locator("#process-story article").nth(n);
       await article.evaluate((e) =>
@@ -196,7 +225,7 @@ const check = (name, value, detail) => {
       await page.waitForFunction(
         (n) =>
           document
-            .querySelector('#process-story button[aria-current="step"]')
+            .querySelector('#process-story a[aria-current="step"]')
             ?.getAttribute("aria-label")
             ?.includes(String(n + 1).padStart(2, "0")),
         n,
@@ -215,12 +244,39 @@ const check = (name, value, detail) => {
       );
       if (n === 0 || n === 4) await shot("desktop-chapter-" + (n + 1));
     }
+    await page
+      .locator("#process-1")
+      .evaluate((e) =>
+        e.scrollIntoView({ behavior: "instant", block: "center" }),
+      );
+    await page.waitForFunction(
+      () =>
+        document
+          .querySelector('#process-story a[aria-current="step"]')
+          ?.getAttribute("href") === "#process-1",
+    );
+    const firstImage = await page
+      .locator("#process-story .sticky img")
+      .getAttribute("src");
+    await page.mouse.move(1200, 500);
+    await page.mouse.wheel(0, 600);
+    await page.waitForFunction(
+      (first) =>
+        document
+          .querySelector("#process-story .sticky img")
+          .getAttribute("src") !== first,
+      firstImage,
+    );
+    check("Mouse wheel changes process photograph", true);
     for (let n = 0; n < 6; n++) {
-      await page.locator("#process-story button").nth(n).click();
+      await page
+        .locator('#process-story a[aria-label^="Go to"]')
+        .nth(n)
+        .click();
       await page.waitForFunction(
         (n) =>
           document
-            .querySelector('#process-story button[aria-current="step"]')
+            .querySelector('#process-story a[aria-current="step"]')
             ?.getAttribute("aria-label")
             ?.includes(String(n + 1).padStart(2, "0")),
         n,
@@ -253,7 +309,7 @@ const check = (name, value, detail) => {
     await page.locator("#facility").scrollIntoViewIfNeeded();
     await shot("desktop-facility");
     await goto("/");
-    const technology = page.locator(".desktop-nav > .tech-menu > a");
+    const technology = page.locator(".desktop-nav > .tech-menu > a").first();
     await technology.focus();
     await technology.press("Tab");
     check(
@@ -272,6 +328,8 @@ const check = (name, value, detail) => {
       "/about",
       "/pilot",
       "/contact",
+      "/specialty-chemicals",
+      "/news",
     ];
     for (const route of routes) {
       await goto(route);
@@ -284,17 +342,92 @@ const check = (name, value, detail) => {
       );
       await noOverflow(route);
       await shot("desktop" + route.replaceAll("/", "-"));
+      const missingAnchors = await page
+        .locator('a[href^="#"]')
+        .evaluateAll((nodes) =>
+          nodes
+            .map((n) => n.getAttribute("href"))
+            .filter(
+              (h) =>
+                h.length > 1 &&
+                !document.getElementById(decodeURIComponent(h.slice(1))),
+            ),
+        );
+      check(
+        "Local anchor targets " + route,
+        missingAnchors.length === 0,
+        missingAnchors,
+      );
+      if (route === "/news") {
+        await page.locator("#recognition").scrollIntoViewIfNeeded();
+        await shot("desktop-news-recognition");
+        await page
+          .locator("#recognition")
+          .screenshot({ path: out + "/desktop-recognition-full.png" });
+      }
+      if (route === "/specialty-chemicals") {
+        await page.locator("#solvents").scrollIntoViewIfNeeded();
+        await shot("desktop-specialty-programmes");
+      }
       if (route === "/outputs") {
-        const buttons = page.locator("section button[aria-pressed]");
-        for (let n = 0; n < (await buttons.count()); n++) {
-          await buttons.nth(n).click();
+        const expected = [
+          ["YieldBoost optimisation", "C5–C20", "intelligence-ml"],
+          ["Magnet efficiency", "76.2%", "magnet-comparison"],
+          ["FuelMax", "10,870", "heavy-industry"],
+          ["NovaNaph", "140°C", "circular-economy"],
+          ["Validation boundary", "3rd", "ship-marine"],
+        ];
+        for (const n of [1, 2, 3, 4, 0, 1]) {
+          const item = page.locator("#evidence-" + n);
+          await item.locator("summary").click();
+          check("Evidence opens " + n, await item.evaluate((e) => e.open));
           check(
-            "Output evidence selector " + n,
-            (await buttons.nth(n).getAttribute("aria-pressed")) === "true",
+            "Evidence heading actually changes " + n,
+            (await item.locator("h3").isVisible()) &&
+              (await item.locator("h3").innerText()) === expected[n][0],
+          );
+          check(
+            "Evidence metric actually changes " + n,
+            (await item.locator(".evidence-metric strong").innerText()) ===
+              expected[n][1],
+          );
+          check(
+            "Evidence photograph actually changes " + n,
+            (await item.locator("img").getAttribute("src")).includes(
+              expected[n][2],
+            ),
+          );
+          check(
+            "One evidence panel open",
+            (await page.locator(".evidence-item[open]").count()) === 1,
           );
         }
+        await page.locator("#evidence-2 summary").focus();
+        await page.locator("#evidence-2 summary").press("Enter");
+        check(
+          "Keyboard opens evidence content",
+          await page.locator("#evidence-2 h3").isVisible(),
+        );
+        await page.locator("#evidence-2").scrollIntoViewIfNeeded();
+        await shot("desktop-evidence-selected");
+        const evidenceAxe = await new AxeBuilder({ page })
+          .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
+          .analyze();
+        report.accessibility.push({
+          route,
+          violations: evidenceAxe.violations,
+        });
+        check(
+          "Evidence WCAG automated audit",
+          evidenceAxe.violations.length === 0,
+          evidenceAxe.violations.map((v) => ({
+            id: v.id,
+            nodes: v.nodes.map((n) => n.target),
+          })),
+        );
       }
     }
+
     for (const width of [1024, 768, 390, 320]) {
       await page.setViewportSize({ width, height: width < 768 ? 844 : 900 });
       await goto("/");
@@ -323,16 +456,26 @@ const check = (name, value, detail) => {
           "magnet-evidence",
           "pathways",
           "facility",
+          "recognition",
         ]) {
           await page.locator("#" + id).scrollIntoViewIfNeeded();
           await shot("mobile-" + id);
         }
         for (const slug of ["p2p", "p2jet", "p2marine", "p2naphtha"]) {
           await page.locator("#pathway-tab-" + slug).click();
-          check(
-            "Mobile pathway " + slug,
-            await page.locator("#pathway-panel-" + slug).isVisible(),
+          await page.waitForURL(base + "/pathways/" + slug);
+          await page.locator('a[href="#route-qualification"]').click();
+          await page.waitForFunction(
+            () =>
+              document
+                .querySelector("#route-qualification")
+                .getBoundingClientRect().top < innerHeight,
           );
+          check(
+            "Mobile pathway scroll " + slug,
+            await page.locator("#route-qualification h2").isVisible(),
+          );
+          await goto("/#pathways");
         }
         for (const route of [
           "/why-us",
@@ -340,12 +483,35 @@ const check = (name, value, detail) => {
           "/technology/magnet",
           "/pilot",
           "/pathways/p2jet",
+          "/specialty-chemicals",
+          "/news",
+          "/outputs",
         ]) {
           await goto(route);
           await noOverflow("mobile " + route);
           await shot("mobile" + route.replaceAll("/", "-"));
         }
       }
+    }
+    for (const route of [
+      "/news",
+      "/specialty-chemicals",
+      "/pathways/p2jet",
+      "/outputs",
+    ]) {
+      await goto(route);
+      await noOverflow("320px " + route);
+      check(
+        "Heading stays inside content margins " + route,
+        await page
+          .locator("h1")
+          .evaluate(
+            (e) =>
+              e.getBoundingClientRect().right <= innerWidth - 12 &&
+              e.scrollWidth <= e.clientWidth + 1,
+          ),
+      );
+      await shot("320" + route.replaceAll("/", "-"));
     }
     await page.emulateMedia({ reducedMotion: "reduce" });
     await goto("/");
@@ -356,10 +522,8 @@ const check = (name, value, detail) => {
       ),
     );
     await page.locator("#pathway-tab-p2marine").click();
-    check(
-      "Reduced motion pathway",
-      await page.locator("#pathway-panel-p2marine").isVisible(),
-    );
+    await page.waitForURL(base + "/pathways/p2marine");
+    check("Reduced motion pathway", page.url().endsWith("/pathways/p2marine"));
     await shot("reduced-motion-pathway");
     const nojs = await browser.newContext({
       javaScriptEnabled: false,
@@ -376,7 +540,31 @@ const check = (name, value, detail) => {
       (await staticPage.locator(".pathway-index a").count()) === 4,
     );
     await staticPage.screenshot({ path: out + "/no-js-hero.png" });
+    for (const slug of ["p2p", "p2jet", "p2marine", "p2naphtha"]) {
+      await staticPage.goto(base + "/#pathways", { waitUntil: "networkidle" });
+      await staticPage.locator("#pathway-tab-" + slug).click();
+      await staticPage.waitForURL(base + "/pathways/" + slug);
+      check(
+        "No-JS one-click pathway " + slug,
+        await staticPage.locator("h1").isVisible(),
+      );
+    }
+    await staticPage.goto(base + "/outputs", { waitUntil: "networkidle" });
+    await staticPage.locator("#evidence-1 summary").click();
+    check(
+      "No-JS Magnet evidence changes",
+      (await staticPage.locator("#evidence-1 h3").isVisible()) &&
+        (await staticPage
+          .locator("#evidence-1 .evidence-metric strong")
+          .innerText()) === "76.2%",
+    );
+    await staticPage.locator("#evidence-3 summary").click();
+    check(
+      "No-JS NovaNaph evidence changes",
+      await staticPage.locator("#evidence-3 h3").isVisible(),
+    );
     await nojs.close();
+    await goto("/");
     const internal = await page
       .locator('a[href^="/"]')
       .evaluateAll((nodes) => [
@@ -409,6 +597,10 @@ const check = (name, value, detail) => {
       ["p2p", "p2jet", "p2marine", "p2naphtha"].every((s) =>
         sitemap.includes("/pathways/" + s),
       ),
+    );
+    check(
+      "New programmes and news in sitemap",
+      sitemap.includes("/specialty-chemicals") && sitemap.includes("/news"),
     );
     check(
       "No browser runtime errors",

@@ -17,7 +17,10 @@ https://carbonmfuel.com/contact
 
 Carbon pathways:
 P2P: https://carbonmfuel.com/pathways/p2p — circular chemical feedstock, subject to technical and regulatory qualification.
-P2Jet: https://carbonmfuel.com/pathways/p2jet — aviation precursor research; not certified jet fuel or SAF.
-P2Marine: https://carbonmfuel.com/pathways/p2marine — marine fuel and blending qualification.
-P2Naphtha: https://carbonmfuel.com/pathways/p2naphtha — NovaNaph petrochemical feedstock and refinery coprocessing qualification.
+P2J: https://carbonmfuel.com/pathways/p2jet — SAF development programme; production-route approval, sustainability eligibility and certification are pending.
+P2M: https://carbonmfuel.com/pathways/p2marine — marine fuel and blending qualification.
+P2N: https://carbonmfuel.com/pathways/p2naphtha — NovaNaph petrochemical feedstock and refinery coprocessing qualification.
 Energy-recovery routes do not create recycled plastic content. Official RCF certification and scheme-specific recognition remain pending.
+
+Specialty chemicals: https://carbonmfuel.com/specialty-chemicals — D40/D60/D80/D100 solvent development targets and lubricant base-oil/PAO-type research; no commercial product qualification claimed.
+Verified wins and public coverage: https://carbonmfuel.com/news

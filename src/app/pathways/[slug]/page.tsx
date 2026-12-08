@@ -91,7 +91,15 @@ export default async function PathwayPage({ params }: Props) {
           </div>
         </div>
       </section>
-      <section className="route-detail field-wrap">
+      <nav
+        className="route-section-nav field-wrap"
+        aria-label="On this pathway"
+      >
+        <a href="#route-overview">Overview ↓</a>
+        <a href="#route-qualification">Qualification ↓</a>
+        <a href="#route-contact">Contact ↓</a>
+      </nav>
+      <section id="route-overview" className="route-detail field-wrap">
         <div>
           <span className="technical-label">The technical route</span>
           <h2 className="mt-5">{p.intro}</h2>
@@ -118,7 +126,7 @@ export default async function PathwayPage({ params }: Props) {
           ))}
         </div>
       </section>
-      <section className="route-checks">
+      <section id="route-qualification" className="route-checks">
         <div className="field-wrap">
           <h2>What needs to be qualified.</h2>
           <ul>
@@ -126,7 +134,7 @@ export default async function PathwayPage({ params }: Props) {
               <li key={c}>{c}</li>
             ))}
           </ul>
-          <div className="route-boundary">
+          <div className="route-boundary" id="route-contact">
             <span className="technical-label">
               Current status & evidence boundary
             </span>
