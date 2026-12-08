@@ -1,0 +1,16 @@
+# CarbonM FuelMax Technology Private Limited (full summary)
+
+CarbonM, founded in 2025, converts mixed plastic waste into clean precursor oils and refines them toward specialty chemicals and sustainable aviation fuel.
+
+Process: plastic waste, YieldBoost pyrolysis (70% oil yield), Magnet purification, then FuelMax (LDO grade) and NovaNaph (naphtha grade). Further processing leads to specialty chemicals (D40 to D100 solvents, lubricant base oils) and SAF (C8 to C16).
+
+Measured results, Magnet (Macana Analytical Laboratory, NABL accredited): chloride 147 to 35 mg/kg (76% lower); sulphur 0.028 to 0.016 wt% (43% lower); micro carbon residue 0.67 to 0.22 wt% (67% lower); TAN 0.62 to 0.29 mg KOH/g (53% lower); oil recovery 95 vol% at 400 C.
+
+FuelMax: flash point 62 C, sulphur 0.02%, ash below 0.01%, water below 0.01%, carbon residue 0.18%, GCV 10,870 kcal/kg.
+NovaNaph: ASTM D86 initial boiling point 38 C, 50% recovery 94 C, final boiling point 140 C.
+
+FuelMax users see 20 to 30% less fuel-related burner and furnace downtime.
+Applications today: drop-in substitution and co-processing for LDO and naphtha; marine fuel (MGO, VLSFO).
+Magnet patent: filed.
+
+Contact: shashwatsharma@carbonmfuel.com, https://carbonmfuel.com/contact

@@ -5,7 +5,6 @@ Use these exact filenames in `public/team/`:
 ```txt
 mihir-tomar-profile.jpg
 shashwat-sharma-profile.jpg
-preeti-tomar-profile.jpg
 deepak-sharma-profile.jpg
 sumant-jois-profile.jpg
 diya-agrawal-profile.jpg

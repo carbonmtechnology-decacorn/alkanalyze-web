@@ -1,0 +1,22 @@
+# CarbonM FuelMax Technology Private Limited
+Website: https://carbonmfuel.com/
+Summary: CarbonM turns mixed plastic waste into clean precursor oils, FuelMax (LDO grade) and NovaNaph (naphtha grade), and refines them toward specialty chemicals and sustainable aviation fuel (SAF). Founded in 2025.
+
+Technology
+- YieldBoost: adaptive pyrolysis that converts mixed plastic waste to oil at 70% yield. https://carbonmfuel.com/technology/yieldboost
+- Magnet: patent-filed purification that turns pyrolysis oil into clean precursor material. https://carbonmfuel.com/technology/magnet
+
+Products
+- FuelMax: clean, decontaminated oil for drop-in substitution and co-processing for LDO. https://carbonmfuel.com/pathways/p2fuel
+- NovaNaph: circular naphtha for refinery co-processing and petrochemical feedstock. https://carbonmfuel.com/pathways/p2naphtha
+- Marine: clean oil for MGO and VLSFO marine fuel applications. https://carbonmfuel.com/pathways/p2marine
+- Specialty chemicals: circular D40 to D100 solvents and premium lubricant base oils. https://carbonmfuel.com/specialty-chemicals
+- SAF: jet-range hydrocarbons, C8 to C16. https://carbonmfuel.com/pathways/p2jet
+
+Feedstock: PE, PP and PS-rich streams, including multilayer and low-value mixed plastic (MLP) that would otherwise reach landfills or incinerators.
+
+Lab data (Macana Analytical Laboratory, NABL accredited): https://carbonmfuel.com/outputs
+Company and team: https://carbonmfuel.com/about
+News: https://carbonmfuel.com/news
+Contact: https://carbonmfuel.com/contact
+Registered office: W-54, Rakesh Kapoor Innovation Centre, BITS Pilani, Pilani Campus, Rajasthan 333031, India.

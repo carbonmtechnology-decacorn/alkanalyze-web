@@ -16,8 +16,8 @@ export const blogCategories = [
   "Circular Fuels",
   "Marine Decarbonization",
   "Industrial Fuel Transition",
-  "Oleum V1 Updates",
-  "Alkanalyze / ML",
+  "Magnet Updates",
+  "YieldBoost / ML",
   "Policy & Compliance",
   "Company News",
 ];
@@ -41,11 +41,11 @@ The challenge is not that the material has no value. The challenge is that mixed
 
 ## Why this matters for industry
 
-Ships, boilers, furnaces and heavy industrial systems still need dense liquid energy. A circular fuel/feedstock pathway can recover carbon from waste streams while reducing dependence on virgin fossil inputs, subject to quality validation and partner-specific blending requirements.
+Ships, boilers, furnaces and heavy industrial systems still need dense liquid energy. A circular fuel/feedstock pathway can recover carbon from waste streams while reducing dependence on virgin fossil inputs.
 
 ## CarbonM's approach
 
-CarbonM combines Oleum V1 conversion with Alkanalyze process intelligence. The goal is not only to make a fuel-like output, but to make the process measurable, traceable and repeatable enough for industrial partners.` ,
+CarbonM combines YieldBoost process optimisation with Magnet downstream oil upgrading. The goal is not only to make a fuel-like output, but to make the process measurable, traceable and repeatable enough for industrial partners.` ,
   },
   {
     slug: "circular-fuel-marine-industrial-decarbonization",
@@ -63,18 +63,18 @@ Electrification is moving quickly, but many industrial and marine applications r
 
 ## Circular fuel is a transition pathway
 
-Waste-derived circular fuel/feedstock can help reduce fossil dependence when it meets safety, quality and compliance requirements. The key is validation: sulphur, chlorine, flash point, viscosity, stability and blending behaviour all matter.
+Waste-derived circular fuel can cut fossil dependence when its quality is right. Sulphur, chlorine, flash point, viscosity, stability and blending behaviour all matter, and Magnet is built to control them.
 
-## What CarbonM is building
+## What CarbonM does
 
-CarbonM is building a controlled route from landfill-bound plastic to circular fuel/feedstock, supported by output testing and an operating data layer. This makes partner validation more systematic.` ,
+CarbonM runs a controlled route from landfill-bound plastic to circular fuel and feedstock, backed by output testing and an operating data layer.` ,
   },
   {
     slug: "consistency-missing-layer-waste-to-fuel",
     title: "Why consistency is the missing layer in waste-to-fuel systems",
     excerpt:
-      "The technology problem is not only conversion. It is variability. Alkanalyze is built around that gap.",
-    category: "Alkanalyze / ML",
+      "The technology problem is not only conversion. It is variability. YieldBoost is built around that gap.",
+    category: "YieldBoost / ML",
     date: "2026-08-10",
     readTime: "4 min read",
     image: "/intelligence-ml.jpg",
@@ -87,8 +87,8 @@ Plastic waste does not arrive as a clean, uniform chemical feedstock. It varies 
 
 A process-data layer can help operators move from reactive operation to measured control. Feedstock data, reactor conditions, condenser behaviour and output tests should not sit in separate notebooks. They should form one feedback loop.
 
-## Alkanalyze's role
+## YieldBoost's role
 
-Alkanalyze is CarbonM's process intelligence layer. It is designed to help characterize feedstock, monitor key variables, predict output properties and standardize operating response over time.` ,
+YieldBoost is CarbonM's process intelligence layer. It is designed to help characterize feedstock, monitor key variables, predict output properties and standardize operating response over time.` ,
   },
 ];
