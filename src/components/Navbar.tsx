@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 
 const links = [
   { name: "Technology", href: "/technology" },
@@ -61,12 +62,16 @@ export default function Navbar() {
           className="cm-menu"
           aria-expanded={open}
           aria-controls="cm-mobile"
+          aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}
         >
-          {open ? "Close" : "Menu"}
+          {open ? <X size={22} strokeWidth={2.2} /> : <Menu size={22} strokeWidth={2.2} />}
         </button>
       </div>
 
+      {open && (
+        <button type="button" className="cm-scrim" aria-label="Close menu" tabIndex={-1} onClick={() => setOpen(false)} />
+      )}
       {open && (
         <nav className="cm-mobile" id="cm-mobile" aria-label="Mobile navigation">
           {links.map((l) => (

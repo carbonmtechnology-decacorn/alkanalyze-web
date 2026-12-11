@@ -84,8 +84,12 @@ export default function ChainField({
     let smooth = stageRef ? stageRef.current : stage;
     const mouse = { x: 0.5, y: 0.5, tx: 0.5, ty: 0.5 };
 
-    const COUNT = window.innerWidth < 720 ? 34 : 70;
-    const BEADS = 44;
+    // Phones and tablets get a lighter drawing: fewer chains, 1x resolution, 30 frames a second.
+    const light = window.matchMedia("(max-width: 899px), (pointer: coarse)").matches;
+    const COUNT = light ? 26 : 70;
+    const BEADS = light ? 30 : 44;
+    const frameGap = light ? 1000 / 30 : 0;
+    let lastFrame = 0;
     const chains = Array.from({ length: COUNT }, (_, i) => {
       const rnd = (n: number) => {
         const x = Math.sin(i * 127.1 + n * 311.7) * 43758.5453;
@@ -105,7 +109,7 @@ export default function ChainField({
 
     const resize = () => {
       const rect = canvas.getBoundingClientRect();
-      dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      dpr = light ? 1 : Math.min(window.devicePixelRatio || 1, 1.5);
       width = Math.max(1, Math.floor(rect.width));
       height = Math.max(1, Math.floor(rect.height));
       canvas.width = Math.floor(width * dpr);
@@ -114,6 +118,11 @@ export default function ChainField({
     };
 
     const draw = (time: number) => {
+      if (frameGap && time - lastFrame < frameGap && !reduced) {
+        if (visible) raf = requestAnimationFrame(draw);
+        return;
+      }
+      lastFrame = time;
       const target = stageRef ? stageRef.current : stage;
       smooth += (target - smooth) * (reduced ? 1 : 0.08);
       mouse.x += (mouse.tx - mouse.x) * 0.05;
@@ -193,7 +202,15 @@ export default function ChainField({
 
     resize();
     start();
+    // The browser toolbar sliding in and out changes the height a little; only a real resize reallocates the canvas.
+    let lastW = canvas.clientWidth;
+    let lastH = canvas.clientHeight;
     const ro = new ResizeObserver(() => {
+      const w = canvas.clientWidth;
+      const h = canvas.clientHeight;
+      if (w === lastW && Math.abs(h - lastH) < lastH * 0.2) return;
+      lastW = w;
+      lastH = h;
       resize();
       start();
     });

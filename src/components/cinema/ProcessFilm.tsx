@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import { ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useWantsVideo } from "@/lib/useWantsVideo";
+import { scrollToY } from "@/lib/scroll";
 import ChainField from "./ChainField";
 import { filmAssets, stages } from "@/data/story";
 
@@ -77,8 +79,37 @@ export default function ProcessFilm() {
     if (!section) return;
     const total = section.offsetHeight - window.innerHeight;
     const top = section.offsetTop + ((index + 0.5) / N) * total;
-    window.scrollTo({ top, behavior: "smooth" });
+    scrollToY(top);
   }, []);
+
+  // Past the last step the next button carries on down the page.
+  const goNext = useCallback(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+    if (active < N - 1) jumpTo(active + 1);
+    else scrollToY(section.offsetTop + section.offsetHeight);
+  }, [active, jumpTo]);
+  const goPrev = useCallback(() => {
+    if (active > 0) jumpTo(active - 1);
+  }, [active, jumpTo]);
+
+  // Swiping sideways on the film moves between steps; vertical swipes still scroll the page.
+  const touch = useRef<{ x: number; y: number } | null>(null);
+  const onTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    touch.current = { x: t.clientX, y: t.clientY };
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    const start = touch.current;
+    touch.current = null;
+    if (!start) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+    if (dx < 0) goNext();
+    else goPrev();
+  };
 
   const stage = stages[active];
 
@@ -90,7 +121,7 @@ export default function ProcessFilm() {
       aria-label="How CarbonM turns plastic waste into specialty chemicals and SAF"
       style={{ height: `${N * 90}vh` }}
     >
-      <div className="cm-film-stick">
+      <div className="cm-film-stick" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
         <div className="cm-film-media" aria-hidden="true">
           {stages.map((s, i) =>
             !filmAssets.stills || missing[i] ? null : (
@@ -98,6 +129,9 @@ export default function ProcessFilm() {
               <img
                 key={s.id}
                 src={`/film/stage-${i + 1}.jpg`}
+                srcSet={`/film/stage-${i + 1}-960.jpg 960w, /film/stage-${i + 1}.jpg 1920w`}
+                sizes="100vw"
+                decoding="async"
                 alt=""
                 className="cm-film-still"
                 data-on={i === active}
@@ -149,6 +183,26 @@ export default function ProcessFilm() {
         <p className="cm-film-chain" key={`chain-${stage.id}`} aria-live="polite">
           {stage.chain}
         </p>
+
+        <div className="cm-film-controls">
+          <p className="cm-film-cue" aria-hidden="true">
+            <ChevronDown size={18} strokeWidth={2.2} />
+            <span>{active < N - 1 ? "Scroll or swipe for the next step" : "Keep scrolling for more"}</span>
+          </p>
+          <div className="cm-film-arrows">
+            <button type="button" className="cm-arrow" onClick={goPrev} disabled={active === 0} aria-label="Previous step">
+              <ChevronLeft size={22} strokeWidth={2.2} />
+            </button>
+            <button
+              type="button"
+              className="cm-arrow"
+              onClick={goNext}
+              aria-label={active < N - 1 ? "Next step" : "Continue past the process"}
+            >
+              <ChevronRight size={22} strokeWidth={2.2} />
+            </button>
+          </div>
+        </div>
 
         <nav className="cm-rail" aria-label="Process stages">
           {stages.map((s, i) => (
