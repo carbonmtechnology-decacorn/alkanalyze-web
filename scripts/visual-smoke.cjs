@@ -64,6 +64,24 @@ const check = (name, ok, detail) => {
       titles.add(await page.locator(".cm-film-title").innerText());
     }
     check(`${label} film shows six stages`, titles.size === 6, [...titles]);
+
+    // Step arrows move between stages and a scroll cue is shown
+    await page.evaluate((y) => window.scrollTo(0, y), film.top + (film.h - viewport.height) * (0.5 / 6));
+    await page.waitForTimeout(600);
+    const first = await page.locator(".cm-film-title").innerText();
+    await page.click("button[aria-label='Next step']");
+    await page.waitForTimeout(2000);
+    const second = await page.locator(".cm-film-title").innerText();
+    check(`${label} next-step arrow advances the film`, first !== second, [first, second]);
+    check(`${label} scroll cue visible`, await page.locator(".cm-film-cue").isVisible());
+    if (label !== "desktop") {
+      await page.evaluate(() => window.scrollTo(0, 0));
+      await page.click(".cm-menu");
+      check(`${label} menu opens`, (await page.locator("#cm-mobile").count()) === 1);
+      await page.mouse.click(viewport.width / 2, viewport.height - 20);
+      await page.waitForTimeout(300);
+      check(`${label} tapping outside closes the menu`, (await page.locator("#cm-mobile").count()) === 0);
+    }
     await page.screenshot({ path: `${out}/home-${label}-film.png` });
     await ctx.close();
   }

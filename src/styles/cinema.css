@@ -19,6 +19,18 @@
   --cm-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+/* On screens wider than 1920px (or a zoomed-out browser) the whole layout scales up with the screen instead of shrinking to a small block. */
+@media (min-width: 1921px) {
+  html {
+    font-size: 0.8334vw;
+  }
+}
+@media (min-width: 3840px) {
+  html {
+    font-size: 32px;
+  }
+}
+
 html.lenis,
 html.lenis body {
   height: auto;
@@ -37,7 +49,7 @@ body {
   line-height: 1.6;
 }
 .cm-wrap {
-  width: min(100% - 2 * var(--cm-gutter), 1280px);
+  width: min(100% - 2 * var(--cm-gutter), 80rem);
   margin-inline: auto;
 }
 .cm-section {
@@ -209,14 +221,26 @@ body {
 }
 .cm-menu {
   display: none;
-  background: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: rgba(255, 255, 255, 0.08);
   border: 1px solid var(--cm-line);
   border-radius: 999px;
   color: #fff;
-  padding: 0.5rem 1rem;
-  font-family: var(--cm-display);
-  font-weight: 560;
   cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.cm-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  border: 0;
+  padding: 0;
+  background: rgba(2, 9, 6, 0.6);
+  cursor: default;
+  -webkit-tap-highlight-color: transparent;
 }
 .cm-mobile {
   display: none;
@@ -269,7 +293,7 @@ body {
 }
 .cm-hero-inner {
   position: relative;
-  max-width: 1280px;
+  max-width: 80rem;
   width: 100%;
   margin: 0 auto;
   padding-bottom: clamp(3rem, 7vw, 5rem);
@@ -330,7 +354,7 @@ body {
   justify-content: space-between;
   gap: 1.5rem;
   flex-wrap: wrap;
-  max-width: 1280px;
+  max-width: 80rem;
   width: 100%;
   margin: 0 auto;
   padding: 1.1rem 0 1.4rem;
@@ -364,6 +388,7 @@ body {
 .cm-film-media {
   position: absolute;
   inset: 0;
+  transform: translateZ(0);
 }
 .cm-film-still,
 .cm-film-video {
@@ -507,7 +532,7 @@ body {
 .cm-film-chain {
   position: absolute;
   right: var(--cm-gutter);
-  bottom: 6.4rem;
+  bottom: 8.6rem;
   max-width: 17rem;
   margin: 0;
   text-align: right;
@@ -516,6 +541,73 @@ body {
   line-height: 1.4;
   color: var(--cm-gold);
   animation: cm-rise 0.8s var(--cm-ease) both;
+}
+.cm-film-controls {
+  position: absolute;
+  left: var(--cm-gutter);
+  right: var(--cm-gutter);
+  bottom: 4.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.cm-film-cue {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-family: var(--cm-display);
+  font-size: 0.92rem;
+  font-weight: 520;
+}
+.cm-film-cue svg {
+  color: var(--cm-gold);
+  animation: cm-nudge 1.8s ease-in-out infinite;
+}
+@keyframes cm-nudge {
+  0%,
+  100% {
+    transform: translateY(-2px);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+.cm-film-arrows {
+  display: flex;
+  gap: 0.6rem;
+}
+.cm-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(4, 17, 12, 0.55);
+  color: #fff;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.2s, border-color 0.2s, opacity 0.2s;
+}
+.cm-arrow:hover:not(:disabled) {
+  background: var(--cm-amber);
+  border-color: var(--cm-amber);
+  color: var(--cm-ink);
+}
+.cm-arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+.cm-arrow:focus-visible {
+  outline: 2px solid var(--cm-gold);
+  outline-offset: 3px;
+}
+.cm-film-stick {
+  touch-action: pan-y;
 }
 .cm-rail {
   position: absolute;
@@ -1438,7 +1530,7 @@ a.cm-card:hover {
     display: none;
   }
   .cm-menu {
-    display: inline-block;
+    display: inline-flex;
   }
   .cm-mobile {
     display: grid;
@@ -1485,7 +1577,7 @@ a.cm-card:hover {
   }
   .cm-film-copy {
     justify-content: flex-end;
-    padding-bottom: 6.5rem;
+    padding-bottom: 9rem;
   }
   .cm-film-vignette {
     background:
@@ -1504,6 +1596,33 @@ a.cm-card:hover {
   }
   .cm-hero-foot span:last-child {
     display: none;
+  }
+}
+
+/* ---------- Lighter compositing on phones and tablets ---------- */
+@media (max-width: 899px), (pointer: coarse) {
+  .cm-film-chains,
+  .cm-hero-chains,
+  .cm-page-hero[data-media] .cm-hero-chains {
+    mix-blend-mode: normal;
+  }
+  .cm-film-tone {
+    mix-blend-mode: normal;
+    opacity: 0.35;
+  }
+  .cm-film-still {
+    transition-duration: 0.5s;
+  }
+  .cm-nav[data-solid="true"],
+  .cm-mobile {
+    backdrop-filter: none;
+    background: rgba(4, 17, 12, 0.94);
+  }
+}
+@media (max-width: 560px) {
+  .cm-film-cue span {
+    max-width: 9.5rem;
+    line-height: 1.25;
   }
 }
 
@@ -1531,5 +1650,8 @@ a.cm-card:hover {
   }
   .cm-film-still {
     transition: none;
+  }
+  .cm-film-cue svg {
+    animation: none;
   }
 }
