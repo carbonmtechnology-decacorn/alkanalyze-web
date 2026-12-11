@@ -1,0 +1,1390 @@
+{
+  "date": "2026-12-08T12:00:38.647Z",
+  "base": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Visible first-screen desktop hero",
+      "pass": true,
+      "detail": {
+        "top": 267,
+        "width": 641.578125,
+        "height": 343.71875,
+        "opacity": "1"
+      }
+    },
+    {
+      "name": "No overflow desktop home",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Homepage WCAG A/AA automated audit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Hero pathway anchor",
+      "pass": true
+    },
+    {
+      "name": "Choose the pathway heading scrolls to controls",
+      "pass": true
+    },
+    {
+      "name": "Pathway hover changes preview p2p",
+      "pass": true
+    },
+    {
+      "name": "One-click pathway route p2p",
+      "pass": true
+    },
+    {
+      "name": "Pathway begins at heading p2p",
+      "pass": true
+    },
+    {
+      "name": "No overflow p2p",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Functional mail CTA p2p",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2p/route-overview",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2p/route-qualification",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2p/route-contact",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Pathway hover changes preview p2jet",
+      "pass": true
+    },
+    {
+      "name": "One-click pathway route p2jet",
+      "pass": true
+    },
+    {
+      "name": "Pathway begins at heading p2jet",
+      "pass": true
+    },
+    {
+      "name": "No overflow p2jet",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Functional mail CTA p2jet",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2jet/route-overview",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2jet/route-qualification",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2jet/route-contact",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Pathway hover changes preview p2marine",
+      "pass": true
+    },
+    {
+      "name": "One-click pathway route p2marine",
+      "pass": true
+    },
+    {
+      "name": "Pathway begins at heading p2marine",
+      "pass": true
+    },
+    {
+      "name": "No overflow p2marine",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Functional mail CTA p2marine",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2marine/route-overview",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2marine/route-qualification",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2marine/route-contact",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Pathway hover changes preview p2naphtha",
+      "pass": true
+    },
+    {
+      "name": "One-click pathway route p2naphtha",
+      "pass": true
+    },
+    {
+      "name": "Pathway begins at heading p2naphtha",
+      "pass": true
+    },
+    {
+      "name": "No overflow p2naphtha",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Functional mail CTA p2naphtha",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2naphtha/route-overview",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2naphtha/route-qualification",
+      "pass": true
+    },
+    {
+      "name": "Pathway section scroll p2naphtha/route-contact",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Keyboard focus changes pathway preview",
+      "pass": true
+    },
+    {
+      "name": "Keyboard Enter opens pathway",
+      "pass": true
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Chapter scroll 1",
+      "pass": true
+    },
+    {
+      "name": "Chapter image 1",
+      "pass": true
+    },
+    {
+      "name": "Chapter scroll 3",
+      "pass": true
+    },
+    {
+      "name": "Chapter image 3",
+      "pass": true
+    },
+    {
+      "name": "Chapter scroll 5",
+      "pass": true
+    },
+    {
+      "name": "Chapter image 5",
+      "pass": true
+    },
+    {
+      "name": "Chapter scroll 6",
+      "pass": true
+    },
+    {
+      "name": "Chapter image 6",
+      "pass": true
+    },
+    {
+      "name": "Chapter scroll 1",
+      "pass": true
+    },
+    {
+      "name": "Chapter image 1",
+      "pass": true
+    },
+    {
+      "name": "Mouse wheel changes process photograph",
+      "pass": true
+    },
+    {
+      "name": "YieldBoost control Kinetics",
+      "pass": true
+    },
+    {
+      "name": "YieldBoost control Measurements",
+      "pass": true
+    },
+    {
+      "name": "YieldBoost control Recommendations",
+      "pass": true
+    },
+    {
+      "name": "Magnet inspect Inspect untreated",
+      "pass": true
+    },
+    {
+      "name": "Magnet inspect Inspect upgraded",
+      "pass": true
+    },
+    {
+      "name": "Magnet inspect Compare both",
+      "pass": true
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Technology keyboard submenu",
+      "pass": true
+    },
+    {
+      "name": "HTTP /technology",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /technology",
+      "pass": true
+    },
+    {
+      "name": "Canonical /technology",
+      "pass": true
+    },
+    {
+      "name": "No overflow /technology",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /technology",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /technology/yieldboost",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /technology/yieldboost",
+      "pass": true
+    },
+    {
+      "name": "Canonical /technology/yieldboost",
+      "pass": true
+    },
+    {
+      "name": "No overflow /technology/yieldboost",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /technology/yieldboost",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /technology/magnet",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /technology/magnet",
+      "pass": true
+    },
+    {
+      "name": "Canonical /technology/magnet",
+      "pass": true
+    },
+    {
+      "name": "No overflow /technology/magnet",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /technology/magnet",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /outputs",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /outputs",
+      "pass": true
+    },
+    {
+      "name": "Canonical /outputs",
+      "pass": true
+    },
+    {
+      "name": "No overflow /outputs",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /outputs",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Evidence opens 1",
+      "pass": true
+    },
+    {
+      "name": "Evidence heading actually changes 1",
+      "pass": true
+    },
+    {
+      "name": "Evidence metric actually changes 1",
+      "pass": true
+    },
+    {
+      "name": "Evidence photograph actually changes 1",
+      "pass": true
+    },
+    {
+      "name": "One evidence panel open",
+      "pass": true
+    },
+    {
+      "name": "Evidence opens 2",
+      "pass": true
+    },
+    {
+      "name": "Evidence heading actually changes 2",
+      "pass": true
+    },
+    {
+      "name": "Evidence metric actually changes 2",
+      "pass": true
+    },
+    {
+      "name": "Evidence photograph actually changes 2",
+      "pass": true
+    },
+    {
+      "name": "One evidence panel open",
+      "pass": true
+    },
+    {
+      "name": "Evidence opens 3",
+      "pass": true
+    },
+    {
+      "name": "Evidence heading actually changes 3",
+      "pass": true
+    },
+    {
+      "name": "Evidence metric actually changes 3",
+      "pass": true
+    },
+    {
+      "name": "Evidence photograph actually changes 3",
+      "pass": true
+    },
+    {
+      "name": "One evidence panel open",
+      "pass": true
+    },
+    {
+      "name": "Evidence opens 4",
+      "pass": true
+    },
+    {
+      "name": "Evidence heading actually changes 4",
+      "pass": true
+    },
+    {
+      "name": "Evidence metric actually changes 4",
+      "pass": true
+    },
+    {
+      "name": "Evidence photograph actually changes 4",
+      "pass": true
+    },
+    {
+      "name": "One evidence panel open",
+      "pass": true
+    },
+    {
+      "name": "Evidence opens 0",
+      "pass": true
+    },
+    {
+      "name": "Evidence heading actually changes 0",
+      "pass": true
+    },
+    {
+      "name": "Evidence metric actually changes 0",
+      "pass": true
+    },
+    {
+      "name": "Evidence photograph actually changes 0",
+      "pass": true
+    },
+    {
+      "name": "One evidence panel open",
+      "pass": true
+    },
+    {
+      "name": "Evidence opens 1",
+      "pass": true
+    },
+    {
+      "name": "Evidence heading actually changes 1",
+      "pass": true
+    },
+    {
+      "name": "Evidence metric actually changes 1",
+      "pass": true
+    },
+    {
+      "name": "Evidence photograph actually changes 1",
+      "pass": true
+    },
+    {
+      "name": "One evidence panel open",
+      "pass": true
+    },
+    {
+      "name": "Keyboard opens evidence content",
+      "pass": true
+    },
+    {
+      "name": "Evidence WCAG automated audit",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /why-us",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /why-us",
+      "pass": true
+    },
+    {
+      "name": "Canonical /why-us",
+      "pass": true
+    },
+    {
+      "name": "No overflow /why-us",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": [
+          {
+            "tag": "DIV",
+            "class": "pointer-events-none absolute -right-12 top-28 h-[430px] w-[430px] rounded-full border border-emerald-300/15 md:h-[700px] md:w-[700px]",
+            "text": "",
+            "right": 1488
+          },
+          {
+            "tag": "DIV",
+            "class": "pointer-events-none absolute -right-12 top-28 h-[430px] w-[430px] rounded-full border-[70px] border-emerald-300/5 md:h-[700px] md:w-[700px]",
+            "text": "",
+            "right": 1488
+          }
+        ]
+      }
+    },
+    {
+      "name": "Local anchor targets /why-us",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /applications",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /applications",
+      "pass": true
+    },
+    {
+      "name": "Canonical /applications",
+      "pass": true
+    },
+    {
+      "name": "No overflow /applications",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /applications",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /about",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /about",
+      "pass": true
+    },
+    {
+      "name": "Canonical /about",
+      "pass": true
+    },
+    {
+      "name": "No overflow /about",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /about",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /pilot",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /pilot",
+      "pass": true
+    },
+    {
+      "name": "Canonical /pilot",
+      "pass": true
+    },
+    {
+      "name": "No overflow /pilot",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /pilot",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /contact",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /contact",
+      "pass": true
+    },
+    {
+      "name": "Canonical /contact",
+      "pass": true
+    },
+    {
+      "name": "No overflow /contact",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /contact",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /specialty-chemicals",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /specialty-chemicals",
+      "pass": true
+    },
+    {
+      "name": "Canonical /specialty-chemicals",
+      "pass": true
+    },
+    {
+      "name": "No overflow /specialty-chemicals",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /specialty-chemicals",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /news",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "One h1 /news",
+      "pass": true
+    },
+    {
+      "name": "Canonical /news",
+      "pass": true
+    },
+    {
+      "name": "No overflow /news",
+      "pass": true,
+      "detail": {
+        "width": 1440,
+        "scroll": 1440,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Local anchor targets /news",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 1024 home",
+      "pass": true,
+      "detail": {
+        "width": 1024,
+        "scroll": 1024,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 768 home",
+      "pass": true,
+      "detail": {
+        "width": 768,
+        "scroll": 768,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 390 home",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Mobile menu expanded",
+      "pass": true
+    },
+    {
+      "name": "Escape closes menu",
+      "pass": true
+    },
+    {
+      "name": "Mobile pathway scroll p2p",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Mobile pathway scroll p2jet",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Mobile pathway scroll p2marine",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Mobile pathway scroll p2naphtha",
+      "pass": true
+    },
+    {
+      "name": "HTTP /#pathways",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "HTTP /why-us",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /why-us",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": [
+          {
+            "tag": "DIV",
+            "class": "pointer-events-none absolute -right-12 top-28 h-[430px] w-[430px] rounded-full border border-emerald-300/15 md:h-[700px] md:w-[700px]",
+            "text": "",
+            "right": 438
+          },
+          {
+            "tag": "DIV",
+            "class": "pointer-events-none absolute -right-12 top-28 h-[430px] w-[430px] rounded-full border-[70px] border-emerald-300/5 md:h-[700px] md:w-[700px]",
+            "text": "",
+            "right": 438
+          }
+        ]
+      }
+    },
+    {
+      "name": "HTTP /technology/yieldboost",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /technology/yieldboost",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": [
+          {
+            "tag": "DIV",
+            "class": "absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-emerald-400/10 blur-[120px]",
+            "text": "",
+            "right": 455
+          }
+        ]
+      }
+    },
+    {
+      "name": "HTTP /technology/magnet",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /technology/magnet",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": [
+          {
+            "tag": "DIV",
+            "class": "absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-emerald-400/10 blur-[120px]",
+            "text": "",
+            "right": 455
+          }
+        ]
+      }
+    },
+    {
+      "name": "HTTP /pilot",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /pilot",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "HTTP /pathways/p2jet",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /pathways/p2jet",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "HTTP /specialty-chemicals",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /specialty-chemicals",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "HTTP /news",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /news",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "HTTP /outputs",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow mobile /outputs",
+      "pass": true,
+      "detail": {
+        "width": 390,
+        "scroll": 390,
+        "overflowing": [
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "1.41 mg KOH/g",
+            "right": 997
+          },
+          {
+            "tag": "TR",
+            "class": "border-t border-emerald-900/10 align-middle",
+            "text": "Carbon residueLow0.18%Much higher tolerance; RMG 380 max around 18%0.33%",
+            "right": 997
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Low",
+            "right": 399.1875
+          },
+          {
+            "tag": "TD",
+            "class": "bg-[#a7cb55] px-5 py-5 text-center font-black text-emerald-950",
+            "text": "0.18%",
+            "right": 595.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Much higher tolerance; RMG 380 max around 18%",
+            "right": 791.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "0.33%",
+            "right": 997
+          },
+          {
+            "tag": "TR",
+            "class": "border-t border-emerald-900/10 align-middle",
+            "text": "Metals / contaminantsShould be lowHeavy metals <0.1 mg/LMetals allowed but contr",
+            "right": 997
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Should be low",
+            "right": 399.1875
+          },
+          {
+            "tag": "TD",
+            "class": "bg-[#a7cb55] px-5 py-5 text-center font-black text-emerald-950",
+            "text": "Heavy metals <0.1 mg/L",
+            "right": 595.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Metals allowed but controlled",
+            "right": 791.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Fe 4.3, Al 2.1, Ca 15.4, Na 1.2, Si 11.3 mg/kg",
+            "right": 997
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-emerald-400/10 blur-[120px]",
+            "text": "",
+            "right": 455
+          }
+        ]
+      }
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 320 home",
+      "pass": true,
+      "detail": {
+        "width": 320,
+        "scroll": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "HTTP /news",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 320px /news",
+      "pass": true,
+      "detail": {
+        "width": 320,
+        "scroll": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Heading stays inside content margins /news",
+      "pass": true
+    },
+    {
+      "name": "HTTP /specialty-chemicals",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 320px /specialty-chemicals",
+      "pass": true,
+      "detail": {
+        "width": 320,
+        "scroll": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Heading stays inside content margins /specialty-chemicals",
+      "pass": true
+    },
+    {
+      "name": "HTTP /pathways/p2jet",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 320px /pathways/p2jet",
+      "pass": true,
+      "detail": {
+        "width": 320,
+        "scroll": 320,
+        "overflowing": []
+      }
+    },
+    {
+      "name": "Heading stays inside content margins /pathways/p2jet",
+      "pass": true
+    },
+    {
+      "name": "HTTP /outputs",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "No overflow 320px /outputs",
+      "pass": true,
+      "detail": {
+        "width": 320,
+        "scroll": 320,
+        "overflowing": [
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "1.41 mg KOH/g",
+            "right": 997
+          },
+          {
+            "tag": "TR",
+            "class": "border-t border-emerald-900/10 align-middle",
+            "text": "Carbon residueLow0.18%Much higher tolerance; RMG 380 max around 18%0.33%",
+            "right": 997
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Low",
+            "right": 399.1875
+          },
+          {
+            "tag": "TD",
+            "class": "bg-[#a7cb55] px-5 py-5 text-center font-black text-emerald-950",
+            "text": "0.18%",
+            "right": 595.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Much higher tolerance; RMG 380 max around 18%",
+            "right": 791.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "0.33%",
+            "right": 997
+          },
+          {
+            "tag": "TR",
+            "class": "border-t border-emerald-900/10 align-middle",
+            "text": "Metals / contaminantsShould be lowHeavy metals <0.1 mg/LMetals allowed but contr",
+            "right": 997
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Should be low",
+            "right": 399.1875
+          },
+          {
+            "tag": "TD",
+            "class": "bg-[#a7cb55] px-5 py-5 text-center font-black text-emerald-950",
+            "text": "Heavy metals <0.1 mg/L",
+            "right": 595.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Metals allowed but controlled",
+            "right": 791.1875
+          },
+          {
+            "tag": "TD",
+            "class": "px-5 py-5 leading-relaxed text-foreground/75",
+            "text": "Fe 4.3, Al 2.1, Ca 15.4, Na 1.2, Si 11.3 mg/kg",
+            "right": 997
+          },
+          {
+            "tag": "DIV",
+            "class": "absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-emerald-400/10 blur-[120px]",
+            "text": "",
+            "right": 420
+          }
+        ]
+      }
+    },
+    {
+      "name": "Heading stays inside content margins /outputs",
+      "pass": true
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Reduced motion CSS",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion pathway",
+      "pass": true
+    },
+    {
+      "name": "No-JS visible hero",
+      "pass": true
+    },
+    {
+      "name": "No-JS crawlable pathway links",
+      "pass": true
+    },
+    {
+      "name": "No-JS one-click pathway p2p",
+      "pass": true
+    },
+    {
+      "name": "No-JS one-click pathway p2jet",
+      "pass": true
+    },
+    {
+      "name": "No-JS one-click pathway p2marine",
+      "pass": true
+    },
+    {
+      "name": "No-JS one-click pathway p2naphtha",
+      "pass": true
+    },
+    {
+      "name": "No-JS Magnet evidence changes",
+      "pass": true
+    },
+    {
+      "name": "No-JS NovaNaph evidence changes",
+      "pass": true
+    },
+    {
+      "name": "HTTP /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /technology",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /technology/yieldboost",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /technology/magnet",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /specialty-chemicals",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /applications",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /outputs",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /why-us",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /about",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /pilot",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /news",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /contact",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /pathways/p2p",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /pathways/p2jet",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /pathways/p2marine",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /pathways/p2naphtha",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /impact",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Internal link /resources",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "Permanent redirect /technology/alkanalyze",
+      "pass": true,
+      "detail": "/technology/yieldboost"
+    },
+    {
+      "name": "Permanent redirect /technology/oleum-v1",
+      "pass": true,
+      "detail": "/technology/magnet"
+    },
+    {
+      "name": "Four pathway sitemap entries",
+      "pass": true
+    },
+    {
+      "name": "New programmes and news in sitemap",
+      "pass": true
+    },
+    {
+      "name": "No browser runtime errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No failed requests",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No console errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "console": [],
+  "responses": [],
+  "metrics": [
+    {
+      "view": "desktop-home",
+      "cls": 0,
+      "lcp": 656
+    }
+  ],
+  "accessibility": [
+    {
+      "route": "/",
+      "violations": []
+    },
+    {
+      "route": "/outputs",
+      "violations": []
+    }
+  ]
+}

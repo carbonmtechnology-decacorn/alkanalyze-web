@@ -1,0 +1,61 @@
+{
+  "base": "http://localhost:3001",
+  "date": "2026-12-08T12:03:11.271Z",
+  "checks": [
+    {
+      "name": "localhost development hydration updates preview",
+      "pass": true
+    },
+    {
+      "name": "localhost process photograph changes",
+      "pass": true
+    },
+    {
+      "name": "localhost route and section scroll p2p",
+      "pass": true
+    },
+    {
+      "name": "localhost route and section scroll p2jet",
+      "pass": true
+    },
+    {
+      "name": "localhost route and section scroll p2marine",
+      "pass": true
+    },
+    {
+      "name": "localhost route and section scroll p2naphtha",
+      "pass": true
+    },
+    {
+      "name": "localhost evidence content Magnet efficiency",
+      "pass": true
+    },
+    {
+      "name": "localhost evidence content FuelMax",
+      "pass": true
+    },
+    {
+      "name": "localhost evidence content NovaNaph",
+      "pass": true
+    },
+    {
+      "name": "localhost evidence content YieldBoost optimisation",
+      "pass": true
+    },
+    {
+      "name": "No failed development chunks",
+      "pass": true
+    },
+    {
+      "name": "No development runtime errors",
+      "pass": true
+    },
+    {
+      "name": "No development console errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "console": [],
+  "failedScripts": []
+}
